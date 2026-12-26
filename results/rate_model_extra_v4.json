@@ -1,0 +1,215 @@
+{
+  "source_files": {
+    "notify_year_panel_2000_2024.csv": "28d8e86119cc53d5235968898d7eb352cf85844587f1c3c5f046522a0337d81a",
+    "hours_year_2000_2024.csv": "075530535848fdd6a80d28e9eda16905bfdf311171d07119742ab91dbc80d99a",
+    "results_stage2.json": "1dd40fe1c351723f01add59e722925788ca0f3736965430709e1b31f33a94daa"
+  },
+  "mine_fire_series": [
+    61,
+    75,
+    49,
+    65,
+    56,
+    67,
+    102,
+    60,
+    73,
+    65,
+    82,
+    84
+  ],
+  "years": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "poisson_rate_main": {
+    "annual_change_pct": 3.659,
+    "ci95_pct": [
+      1.671,
+      5.686
+    ],
+    "p": 0.0002762764769391459,
+    "n_years": 12,
+    "deviance": 20.409,
+    "df_resid": 10,
+    "p_deviance": 0.02561116207933252,
+    "p_bonferroni8": 0.002210211815513167
+  },
+  "poisson_count_main": {
+    "annual_change_pct": 2.613,
+    "ci95_pct": [
+      0.617,
+      4.649
+    ],
+    "p": 0.010076894931014251,
+    "n_years": 12,
+    "deviance": 24.846,
+    "df_resid": 10,
+    "p_deviance": 0.005645699187979681,
+    "p_bonferroni8": 0.08061515944811401
+  },
+  "rate_overdispersion": {
+    "deviance": 20.409,
+    "df_resid": 10,
+    "p_deviance": 0.02561116207933252,
+    "phi": 2.0409
+  },
+  "quasi_poisson_rate": {
+    "dispersion_phi": 2.0409,
+    "se_scaled": 0.014117,
+    "t_stat": 2.5455,
+    "p_t_df10": 0.029085415469457778,
+    "p_z": 0.010910801731015735
+  },
+  "negative_binomial_rate": {
+    "ok": true,
+    "annual_change_pct": 3.682,
+    "ci95_pct": [
+      1.062,
+      6.371
+    ],
+    "p": 0.005632464666543682,
+    "alpha": 0.0102
+  },
+  "year_exclusion_sensitivity": {
+    "excl_2019": {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "n_years": 11,
+      "poisson_count": {
+        "annual_change_pct": 2.542,
+        "ci95_pct": [
+          0.505,
+          4.62
+        ],
+        "p": 0.014207137915753494,
+        "n_years": 11,
+        "deviance": 11.226,
+        "df_resid": 9,
+        "p_deviance": 0.2605583656246451,
+        "p_bonferroni8": 0.11365710332602795
+      },
+      "poisson_rate": {
+        "annual_change_pct": 3.593,
+        "ci95_pct": [
+          1.566,
+          5.66
+        ],
+        "p": 0.00046170098741030445,
+        "n_years": 11,
+        "deviance": 8.434,
+        "df_resid": 9,
+        "p_deviance": 0.4910286462406641,
+        "p_bonferroni8": 0.0036936078992824356
+      }
+    },
+    "excl_2024": {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "n_years": 11,
+      "poisson_count": {
+        "annual_change_pct": 2.32,
+        "ci95_pct": [
+          0.035,
+          4.658
+        ],
+        "p": 0.04659728773969744,
+        "n_years": 11,
+        "deviance": 24.594,
+        "df_resid": 9,
+        "p_deviance": 0.0034549769519816417,
+        "p_bonferroni8": 0.37277830191757955
+      },
+      "poisson_rate": {
+        "annual_change_pct": 3.715,
+        "ci95_pct": [
+          1.425,
+          6.057
+        ],
+        "p": 0.0013640132464821423,
+        "n_years": 11,
+        "deviance": 20.4,
+        "df_resid": 9,
+        "p_deviance": 0.015597743385285436,
+        "p_bonferroni8": 0.010912105971857138
+      }
+    },
+    "excl_2019_2024": {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "n_years": 10,
+      "poisson_count": {
+        "annual_change_pct": 1.932,
+        "ci95_pct": [
+          -0.407,
+          4.325
+        ],
+        "p": 0.10618464571126708,
+        "n_years": 10,
+        "deviance": 10.215,
+        "df_resid": 8,
+        "p_deviance": 0.250252557085723,
+        "p_bonferroni8": 0.8494771656901366
+      },
+      "poisson_rate": {
+        "annual_change_pct": 3.358,
+        "ci95_pct": [
+          1.019,
+          5.752
+        ],
+        "p": 0.0046918009177140145,
+        "n_years": 10,
+        "deviance": 8.287,
+        "df_resid": 8,
+        "p_deviance": 0.4059288305377295,
+        "p_bonferroni8": 0.037534407341712116
+      }
+    }
+  },
+  "checks": {
+    "rate_main_matches_stage2": true,
+    "count_main_matches_stage2": true
+  }
+}
