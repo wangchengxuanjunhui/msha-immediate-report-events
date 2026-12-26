@@ -1,0 +1,5178 @@
+{
+ "n_checks": 794,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "raw_total_rows",
+   "ok": true,
+   "got": 276489,
+   "expected": 276489
+  },
+  {
+   "name": "raw_kept_2000_2024",
+   "ok": true,
+   "got": 265442,
+   "expected": 265442
+  },
+  {
+   "name": "raw_excluded_2025",
+   "ok": true,
+   "got": 5610,
+   "expected": 5610
+  },
+  {
+   "name": "raw_excluded_2026",
+   "ok": true,
+   "got": 5437,
+   "expected": 5437
+  },
+  {
+   "name": "marked_n",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "unmarked_not_marked",
+   "ok": true,
+   "got": 55851,
+   "expected": 55851
+  },
+  {
+   "name": "unmarked_nvf",
+   "ok": true,
+   "got": 174188,
+   "expected": 174188
+  },
+  {
+   "name": "marked_coal",
+   "ok": true,
+   "got": 25464,
+   "expected": 25464
+  },
+  {
+   "name": "marked_metal",
+   "ok": true,
+   "got": 9939,
+   "expected": 9939
+  },
+  {
+   "name": "main_marked_n",
+   "ok": true,
+   "got": 8377,
+   "expected": 8377
+  },
+  {
+   "name": "full_no_injury",
+   "ok": true,
+   "got": 24704,
+   "expected": 24704
+  },
+  {
+   "name": "full_injury",
+   "ok": true,
+   "got": 10484,
+   "expected": 10484
+  },
+  {
+   "name": "full_severe",
+   "ok": true,
+   "got": 1453,
+   "expected": 1453
+  },
+  {
+   "name": "full_fatal",
+   "ok": true,
+   "got": 1151,
+   "expected": 1151
+  },
+  {
+   "name": "main_deg_08",
+   "ok": true,
+   "got": 86,
+   "expected": 86
+  },
+  {
+   "name": "main_deg_09",
+   "ok": true,
+   "got": 25,
+   "expected": 25
+  },
+  {
+   "name": "main_deg_missing",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_deg_08",
+   "ok": true,
+   "got": 142,
+   "expected": 142
+  },
+  {
+   "name": "full_deg_09",
+   "ok": true,
+   "got": 68,
+   "expected": 68
+  },
+  {
+   "name": "full_deg_missing",
+   "ok": true,
+   "got": 5,
+   "expected": 5
+  },
+  {
+   "name": "hours_total",
+   "ok": true,
+   "got": 12245091081,
+   "expected": 12245091081
+  },
+  {
+   "name": "hours_coal",
+   "ok": true,
+   "got": 3840255554,
+   "expected": 3840255554
+  },
+  {
+   "name": "hours_metal",
+   "ok": true,
+   "got": 8404835527,
+   "expected": 8404835527
+  },
+  {
+   "name": "hours_25_years",
+   "ok": true,
+   "got": 25,
+   "expected": 25
+  },
+  {
+   "name": "hours_closure",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "csv_events_rows",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "csv_year_panel_rows",
+   "ok": true,
+   "got": 300,
+   "expected": 300
+  },
+  {
+   "name": "csv_hours_rows",
+   "ok": true,
+   "got": 25,
+   "expected": 25
+  },
+  {
+   "name": "csv_main_table_rows",
+   "ok": true,
+   "got": 13,
+   "expected": 13
+  },
+  {
+   "name": "csv_full_table_rows",
+   "ok": true,
+   "got": 13,
+   "expected": 13
+  },
+  {
+   "name": "csv_annual_rows",
+   "ok": true,
+   "got": 25,
+   "expected": 25
+  },
+  {
+   "name": "csv_cm_rows",
+   "ok": true,
+   "got": 27,
+   "expected": 27
+  },
+  {
+   "name": "csv_bp_rows",
+   "ok": true,
+   "got": 25,
+   "expected": 25
+  },
+  {
+   "name": "csv_yp_sum",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "csv_yp_coal_sum",
+   "ok": true,
+   "got": 25464,
+   "expected": 25464
+  },
+  {
+   "name": "csv_yp_metal_sum",
+   "ok": true,
+   "got": 9939,
+   "expected": 9939
+  },
+  {
+   "name": "csv_hours_sum",
+   "ok": true,
+   "got": 12245091081,
+   "expected": 12245091081
+  },
+  {
+   "name": "csv_annual_all_sum",
+   "ok": true,
+   "got": 265442,
+   "expected": 265442
+  },
+  {
+   "name": "csv_annual_marked_sum",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "csv_main_table_sum",
+   "ok": true,
+   "got": 8377,
+   "expected": 8377
+  },
+  {
+   "name": "csv_full_table_sum",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "csv_bp_sum",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "csv_cm_sum",
+   "ok": true,
+   "got": 8377,
+   "expected": 8377
+  },
+  {
+   "name": "csv_ev_injury_sum",
+   "ok": true,
+   "got": 10484,
+   "expected": 10484
+  },
+  {
+   "name": "csv_ev_noinj_sum",
+   "ok": true,
+   "got": 24704,
+   "expected": 24704
+  },
+  {
+   "name": "csv_ev_severe_sum",
+   "ok": true,
+   "got": 1453,
+   "expected": 1453
+  },
+  {
+   "name": "csv_ev_fatal_sum",
+   "ok": true,
+   "got": 1151,
+   "expected": 1151
+  },
+  {
+   "name": "csv_ev_doc_unique",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "csv_bp_closure",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "csv_bp_coal_closure",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "json_accidents",
+   "ok": true,
+   "got": 265442,
+   "expected": 265442
+  },
+  {
+   "name": "json_marked",
+   "ok": true,
+   "got": 35403,
+   "expected": 35403
+  },
+  {
+   "name": "json_marked_share",
+   "ok": true,
+   "got": 13.34,
+   "expected": 13.34
+  },
+  {
+   "name": "json_main_marked",
+   "ok": true,
+   "got": 8377,
+   "expected": 8377
+  },
+  {
+   "name": "json_main_coal",
+   "ok": true,
+   "got": 5001,
+   "expected": 5001
+  },
+  {
+   "name": "json_main_coal_pct",
+   "ok": true,
+   "got": 59.7,
+   "expected": 59.7
+  },
+  {
+   "name": "json_main_metal",
+   "ok": true,
+   "got": 3376,
+   "expected": 3376
+  },
+  {
+   "name": "json_main_metal_pct",
+   "ok": true,
+   "got": 40.3,
+   "expected": 40.3
+  },
+  {
+   "name": "json_main_noinj_n",
+   "ok": true,
+   "got": 5877,
+   "expected": 5877
+  },
+  {
+   "name": "json_main_noinj_pct",
+   "ok": true,
+   "got": 70.16,
+   "expected": 70.16
+  },
+  {
+   "name": "json_main_noinj_ci",
+   "ok": true,
+   "got": [
+    69.17,
+    71.13
+   ],
+   "expected": [
+    69.17,
+    71.13
+   ]
+  },
+  {
+   "name": "json_main_injury_n",
+   "ok": true,
+   "got": 2389,
+   "expected": 2389
+  },
+  {
+   "name": "json_main_injury_pct",
+   "ok": true,
+   "got": 28.52,
+   "expected": 28.52
+  },
+  {
+   "name": "json_main_severe",
+   "ok": true,
+   "got": 473,
+   "expected": 473
+  },
+  {
+   "name": "json_main_severe_pct",
+   "ok": true,
+   "got": 5.65,
+   "expected": 5.65
+  },
+  {
+   "name": "json_main_fatal",
+   "ok": true,
+   "got": 385,
+   "expected": 385
+  },
+  {
+   "name": "json_main_fatal_pct",
+   "ok": true,
+   "got": 4.6,
+   "expected": 4.6
+  },
+  {
+   "name": "json_main_hours",
+   "ok": true,
+   "got": 5451046635,
+   "expected": 5451046635
+  },
+  {
+   "name": "json_main_rate_2013",
+   "ok": true,
+   "got": 0.376,
+   "expected": 0.376
+  },
+  {
+   "name": "json_main_rate_2024",
+   "ok": true,
+   "got": 0.262,
+   "expected": 0.262
+  },
+  {
+   "name": "main_ROOF FALL_n",
+   "ok": true,
+   "got": 2648,
+   "expected": 2648
+  },
+  {
+   "name": "main_ROOF FALL_share",
+   "ok": true,
+   "got": 31.61,
+   "expected": 31.61
+  },
+  {
+   "name": "main_ROOF FALL_share_ci",
+   "ok": true,
+   "got": [
+    30.62,
+    32.61
+   ],
+   "expected": [
+    30.62,
+    32.61
+   ]
+  },
+  {
+   "name": "main_ROOF FALL_noinj_n",
+   "ok": true,
+   "got": 2625,
+   "expected": 2625
+  },
+  {
+   "name": "main_ROOF FALL_noinj_pct",
+   "ok": true,
+   "got": 99.13,
+   "expected": 99.13
+  },
+  {
+   "name": "main_ROOF FALL_noinj_ci",
+   "ok": true,
+   "got": [
+    98.7,
+    99.42
+   ],
+   "expected": [
+    98.7,
+    99.42
+   ]
+  },
+  {
+   "name": "main_ROOF FALL_injury_n",
+   "ok": true,
+   "got": 23,
+   "expected": 23
+  },
+  {
+   "name": "main_ROOF FALL_injury_pct",
+   "ok": true,
+   "got": 0.87,
+   "expected": 0.87
+  },
+  {
+   "name": "main_ROOF FALL_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_ROOF FALL_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_ROOF FALL_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_ROOF FALL_coal_n",
+   "ok": true,
+   "got": 2460,
+   "expected": 2460
+  },
+  {
+   "name": "main_ROOF FALL_coal_pct",
+   "ok": true,
+   "got": 92.9,
+   "expected": 92.9
+  },
+  {
+   "name": "main_ROOF FALL_y2013",
+   "ok": true,
+   "got": 330,
+   "expected": 330
+  },
+  {
+   "name": "main_ROOF FALL_y2024",
+   "ok": true,
+   "got": 186,
+   "expected": 186
+  },
+  {
+   "name": "main_ROOF FALL_change",
+   "ok": true,
+   "got": -43.6,
+   "expected": -43.6
+  },
+  {
+   "name": "full_ROOF FALL_n",
+   "ok": true,
+   "got": 17037,
+   "expected": 17037
+  },
+  {
+   "name": "full_ROOF FALL_share",
+   "ok": true,
+   "got": 48.12,
+   "expected": 48.12
+  },
+  {
+   "name": "full_ROOF FALL_noinj_n",
+   "ok": true,
+   "got": 16777,
+   "expected": 16777
+  },
+  {
+   "name": "full_ROOF FALL_severe",
+   "ok": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "full_ROOF FALL_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_ROOF FALL_coal_n",
+   "ok": true,
+   "got": 16563,
+   "expected": 16563
+  },
+  {
+   "name": "main_SERIOUS INJURY_n",
+   "ok": true,
+   "got": 1816,
+   "expected": 1816
+  },
+  {
+   "name": "main_SERIOUS INJURY_share",
+   "ok": true,
+   "got": 21.68,
+   "expected": 21.68
+  },
+  {
+   "name": "main_SERIOUS INJURY_share_ci",
+   "ok": true,
+   "got": [
+    20.81,
+    22.57
+   ],
+   "expected": [
+    20.81,
+    22.57
+   ]
+  },
+  {
+   "name": "main_SERIOUS INJURY_noinj_n",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_SERIOUS INJURY_noinj_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_SERIOUS INJURY_noinj_ci",
+   "ok": true,
+   "got": [
+    0.0,
+    0.21
+   ],
+   "expected": [
+    0.0,
+    0.21
+   ]
+  },
+  {
+   "name": "main_SERIOUS INJURY_injury_n",
+   "ok": true,
+   "got": 1725,
+   "expected": 1725
+  },
+  {
+   "name": "main_SERIOUS INJURY_injury_pct",
+   "ok": true,
+   "got": 94.99,
+   "expected": 94.99
+  },
+  {
+   "name": "main_SERIOUS INJURY_severe",
+   "ok": true,
+   "got": 85,
+   "expected": 85
+  },
+  {
+   "name": "main_SERIOUS INJURY_severe_pct",
+   "ok": true,
+   "got": 4.68,
+   "expected": 4.68
+  },
+  {
+   "name": "main_SERIOUS INJURY_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_SERIOUS INJURY_coal_n",
+   "ok": true,
+   "got": 666,
+   "expected": 666
+  },
+  {
+   "name": "main_SERIOUS INJURY_coal_pct",
+   "ok": true,
+   "got": 36.67,
+   "expected": 36.67
+  },
+  {
+   "name": "main_SERIOUS INJURY_y2013",
+   "ok": true,
+   "got": 245,
+   "expected": 245
+  },
+  {
+   "name": "main_SERIOUS INJURY_y2024",
+   "ok": true,
+   "got": 123,
+   "expected": 123
+  },
+  {
+   "name": "main_SERIOUS INJURY_change",
+   "ok": true,
+   "got": -49.8,
+   "expected": -49.8
+  },
+  {
+   "name": "full_SERIOUS INJURY_n",
+   "ok": true,
+   "got": 8384,
+   "expected": 8384
+  },
+  {
+   "name": "full_SERIOUS INJURY_share",
+   "ok": true,
+   "got": 23.68,
+   "expected": 23.68
+  },
+  {
+   "name": "full_SERIOUS INJURY_noinj_n",
+   "ok": true,
+   "got": 5,
+   "expected": 5
+  },
+  {
+   "name": "full_SERIOUS INJURY_severe",
+   "ok": true,
+   "got": 293,
+   "expected": 293
+  },
+  {
+   "name": "full_SERIOUS INJURY_fatal",
+   "ok": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "full_SERIOUS INJURY_coal_n",
+   "ok": true,
+   "got": 3452,
+   "expected": 3452
+  },
+  {
+   "name": "main_HOISTING_n",
+   "ok": true,
+   "got": 1678,
+   "expected": 1678
+  },
+  {
+   "name": "main_HOISTING_share",
+   "ok": true,
+   "got": 20.03,
+   "expected": 20.03
+  },
+  {
+   "name": "main_HOISTING_share_ci",
+   "ok": true,
+   "got": [
+    19.19,
+    20.9
+   ],
+   "expected": [
+    19.19,
+    20.9
+   ]
+  },
+  {
+   "name": "main_HOISTING_noinj_n",
+   "ok": true,
+   "got": 1628,
+   "expected": 1628
+  },
+  {
+   "name": "main_HOISTING_noinj_pct",
+   "ok": true,
+   "got": 97.02,
+   "expected": 97.02
+  },
+  {
+   "name": "main_HOISTING_noinj_ci",
+   "ok": true,
+   "got": [
+    96.09,
+    97.73
+   ],
+   "expected": [
+    96.09,
+    97.73
+   ]
+  },
+  {
+   "name": "main_HOISTING_injury_n",
+   "ok": true,
+   "got": 50,
+   "expected": 50
+  },
+  {
+   "name": "main_HOISTING_injury_pct",
+   "ok": true,
+   "got": 2.98,
+   "expected": 2.98
+  },
+  {
+   "name": "main_HOISTING_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_HOISTING_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_HOISTING_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_HOISTING_coal_n",
+   "ok": true,
+   "got": 892,
+   "expected": 892
+  },
+  {
+   "name": "main_HOISTING_coal_pct",
+   "ok": true,
+   "got": 53.16,
+   "expected": 53.16
+  },
+  {
+   "name": "main_HOISTING_y2013",
+   "ok": true,
+   "got": 149,
+   "expected": 149
+  },
+  {
+   "name": "main_HOISTING_y2024",
+   "ok": true,
+   "got": 107,
+   "expected": 107
+  },
+  {
+   "name": "main_HOISTING_change",
+   "ok": true,
+   "got": -28.2,
+   "expected": -28.2
+  },
+  {
+   "name": "full_HOISTING_n",
+   "ok": true,
+   "got": 4267,
+   "expected": 4267
+  },
+  {
+   "name": "full_HOISTING_share",
+   "ok": true,
+   "got": 12.05,
+   "expected": 12.05
+  },
+  {
+   "name": "full_HOISTING_noinj_n",
+   "ok": true,
+   "got": 4090,
+   "expected": 4090
+  },
+  {
+   "name": "full_HOISTING_severe",
+   "ok": true,
+   "got": 3,
+   "expected": 3
+  },
+  {
+   "name": "full_HOISTING_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_HOISTING_coal_n",
+   "ok": true,
+   "got": 2421,
+   "expected": 2421
+  },
+  {
+   "name": "main_MINE FIRE_n",
+   "ok": true,
+   "got": 839,
+   "expected": 839
+  },
+  {
+   "name": "main_MINE FIRE_share",
+   "ok": true,
+   "got": 10.02,
+   "expected": 10.02
+  },
+  {
+   "name": "main_MINE FIRE_share_ci",
+   "ok": true,
+   "got": [
+    9.39,
+    10.68
+   ],
+   "expected": [
+    9.39,
+    10.68
+   ]
+  },
+  {
+   "name": "main_MINE FIRE_noinj_n",
+   "ok": true,
+   "got": 822,
+   "expected": 822
+  },
+  {
+   "name": "main_MINE FIRE_noinj_pct",
+   "ok": true,
+   "got": 97.97,
+   "expected": 97.97
+  },
+  {
+   "name": "main_MINE FIRE_noinj_ci",
+   "ok": true,
+   "got": [
+    96.78,
+    98.73
+   ],
+   "expected": [
+    96.78,
+    98.73
+   ]
+  },
+  {
+   "name": "main_MINE FIRE_injury_n",
+   "ok": true,
+   "got": 17,
+   "expected": 17
+  },
+  {
+   "name": "main_MINE FIRE_injury_pct",
+   "ok": true,
+   "got": 2.03,
+   "expected": 2.03
+  },
+  {
+   "name": "main_MINE FIRE_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_MINE FIRE_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_MINE FIRE_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_MINE FIRE_coal_n",
+   "ok": true,
+   "got": 419,
+   "expected": 419
+  },
+  {
+   "name": "main_MINE FIRE_coal_pct",
+   "ok": true,
+   "got": 49.94,
+   "expected": 49.94
+  },
+  {
+   "name": "main_MINE FIRE_y2013",
+   "ok": true,
+   "got": 61,
+   "expected": 61
+  },
+  {
+   "name": "main_MINE FIRE_y2024",
+   "ok": true,
+   "got": 84,
+   "expected": 84
+  },
+  {
+   "name": "main_MINE FIRE_change",
+   "ok": true,
+   "got": 37.7,
+   "expected": 37.7
+  },
+  {
+   "name": "full_MINE FIRE_n",
+   "ok": true,
+   "got": 1632,
+   "expected": 1632
+  },
+  {
+   "name": "full_MINE FIRE_share",
+   "ok": true,
+   "got": 4.61,
+   "expected": 4.61
+  },
+  {
+   "name": "full_MINE FIRE_noinj_n",
+   "ok": true,
+   "got": 1576,
+   "expected": 1576
+  },
+  {
+   "name": "full_MINE FIRE_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_MINE FIRE_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_MINE FIRE_coal_n",
+   "ok": true,
+   "got": 811,
+   "expected": 811
+  },
+  {
+   "name": "main_DEATH_n",
+   "ok": true,
+   "got": 385,
+   "expected": 385
+  },
+  {
+   "name": "main_DEATH_share",
+   "ok": true,
+   "got": 4.6,
+   "expected": 4.6
+  },
+  {
+   "name": "main_DEATH_share_ci",
+   "ok": true,
+   "got": [
+    4.17,
+    5.07
+   ],
+   "expected": [
+    4.17,
+    5.07
+   ]
+  },
+  {
+   "name": "main_DEATH_noinj_n",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_DEATH_noinj_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_DEATH_noinj_ci",
+   "ok": true,
+   "got": [
+    0.0,
+    0.99
+   ],
+   "expected": [
+    0.0,
+    0.99
+   ]
+  },
+  {
+   "name": "main_DEATH_injury_n",
+   "ok": true,
+   "got": 385,
+   "expected": 385
+  },
+  {
+   "name": "main_DEATH_injury_pct",
+   "ok": true,
+   "got": 100.0,
+   "expected": 100.0
+  },
+  {
+   "name": "main_DEATH_severe",
+   "ok": true,
+   "got": 385,
+   "expected": 385
+  },
+  {
+   "name": "main_DEATH_severe_pct",
+   "ok": true,
+   "got": 100.0,
+   "expected": 100.0
+  },
+  {
+   "name": "main_DEATH_fatal",
+   "ok": true,
+   "got": 385,
+   "expected": 385
+  },
+  {
+   "name": "main_DEATH_coal_n",
+   "ok": true,
+   "got": 140,
+   "expected": 140
+  },
+  {
+   "name": "main_DEATH_coal_pct",
+   "ok": true,
+   "got": 36.36,
+   "expected": 36.36
+  },
+  {
+   "name": "main_DEATH_y2013",
+   "ok": true,
+   "got": 41,
+   "expected": 41
+  },
+  {
+   "name": "main_DEATH_y2024",
+   "ok": true,
+   "got": 28,
+   "expected": 28
+  },
+  {
+   "name": "main_DEATH_change",
+   "ok": true,
+   "got": -31.7,
+   "expected": -31.7
+  },
+  {
+   "name": "full_DEATH_n",
+   "ok": true,
+   "got": 1155,
+   "expected": 1155
+  },
+  {
+   "name": "full_DEATH_share",
+   "ok": true,
+   "got": 3.26,
+   "expected": 3.26
+  },
+  {
+   "name": "full_DEATH_noinj_n",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_DEATH_severe",
+   "ok": true,
+   "got": 1150,
+   "expected": 1150
+  },
+  {
+   "name": "full_DEATH_fatal",
+   "ok": true,
+   "got": 1150,
+   "expected": 1150
+  },
+  {
+   "name": "full_DEATH_coal_n",
+   "ok": true,
+   "got": 546,
+   "expected": 546
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_n",
+   "ok": true,
+   "got": 222,
+   "expected": 222
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_share",
+   "ok": true,
+   "got": 2.65,
+   "expected": 2.65
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_share_ci",
+   "ok": true,
+   "got": [
+    2.33,
+    3.02
+   ],
+   "expected": [
+    2.33,
+    3.02
+   ]
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_noinj_n",
+   "ok": true,
+   "got": 192,
+   "expected": 192
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_noinj_pct",
+   "ok": true,
+   "got": 86.49,
+   "expected": 86.49
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_noinj_ci",
+   "ok": true,
+   "got": [
+    81.36,
+    90.37
+   ],
+   "expected": [
+    81.36,
+    90.37
+   ]
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_injury_n",
+   "ok": true,
+   "got": 30,
+   "expected": 30
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_injury_pct",
+   "ok": true,
+   "got": 13.51,
+   "expected": 13.51
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_coal_n",
+   "ok": true,
+   "got": 120,
+   "expected": 120
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_coal_pct",
+   "ok": true,
+   "got": 54.05,
+   "expected": 54.05
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_y2013",
+   "ok": true,
+   "got": 39,
+   "expected": 39
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_y2024",
+   "ok": true,
+   "got": 15,
+   "expected": 15
+  },
+  {
+   "name": "main_GAS OF DUST IGNITION_change",
+   "ok": true,
+   "got": -61.5,
+   "expected": -61.5
+  },
+  {
+   "name": "full_GAS OF DUST IGNITION_n",
+   "ok": true,
+   "got": 1018,
+   "expected": 1018
+  },
+  {
+   "name": "full_GAS OF DUST IGNITION_share",
+   "ok": true,
+   "got": 2.88,
+   "expected": 2.88
+  },
+  {
+   "name": "full_GAS OF DUST IGNITION_noinj_n",
+   "ok": true,
+   "got": 922,
+   "expected": 922
+  },
+  {
+   "name": "full_GAS OF DUST IGNITION_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_GAS OF DUST IGNITION_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_GAS OF DUST IGNITION_coal_n",
+   "ok": true,
+   "got": 726,
+   "expected": 726
+  },
+  {
+   "name": "main_ENTRAPMENT_n",
+   "ok": true,
+   "got": 454,
+   "expected": 454
+  },
+  {
+   "name": "main_ENTRAPMENT_share",
+   "ok": true,
+   "got": 5.42,
+   "expected": 5.42
+  },
+  {
+   "name": "main_ENTRAPMENT_share_ci",
+   "ok": true,
+   "got": [
+    4.95,
+    5.93
+   ],
+   "expected": [
+    4.95,
+    5.93
+   ]
+  },
+  {
+   "name": "main_ENTRAPMENT_noinj_n",
+   "ok": true,
+   "got": 416,
+   "expected": 416
+  },
+  {
+   "name": "main_ENTRAPMENT_noinj_pct",
+   "ok": true,
+   "got": 91.63,
+   "expected": 91.63
+  },
+  {
+   "name": "main_ENTRAPMENT_noinj_ci",
+   "ok": true,
+   "got": [
+    88.72,
+    93.84
+   ],
+   "expected": [
+    88.72,
+    93.84
+   ]
+  },
+  {
+   "name": "main_ENTRAPMENT_injury_n",
+   "ok": true,
+   "got": 37,
+   "expected": 37
+  },
+  {
+   "name": "main_ENTRAPMENT_injury_pct",
+   "ok": true,
+   "got": 8.15,
+   "expected": 8.15
+  },
+  {
+   "name": "main_ENTRAPMENT_severe",
+   "ok": true,
+   "got": 2,
+   "expected": 2
+  },
+  {
+   "name": "main_ENTRAPMENT_severe_pct",
+   "ok": true,
+   "got": 0.44,
+   "expected": 0.44
+  },
+  {
+   "name": "main_ENTRAPMENT_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_ENTRAPMENT_coal_n",
+   "ok": true,
+   "got": 157,
+   "expected": 157
+  },
+  {
+   "name": "main_ENTRAPMENT_coal_pct",
+   "ok": true,
+   "got": 34.58,
+   "expected": 34.58
+  },
+  {
+   "name": "main_ENTRAPMENT_y2013",
+   "ok": true,
+   "got": 45,
+   "expected": 45
+  },
+  {
+   "name": "main_ENTRAPMENT_y2024",
+   "ok": true,
+   "got": 32,
+   "expected": 32
+  },
+  {
+   "name": "main_ENTRAPMENT_change",
+   "ok": true,
+   "got": -28.9,
+   "expected": -28.9
+  },
+  {
+   "name": "full_ENTRAPMENT_n",
+   "ok": true,
+   "got": 788,
+   "expected": 788
+  },
+  {
+   "name": "full_ENTRAPMENT_share",
+   "ok": true,
+   "got": 2.23,
+   "expected": 2.23
+  },
+  {
+   "name": "full_ENTRAPMENT_noinj_n",
+   "ok": true,
+   "got": 676,
+   "expected": 676
+  },
+  {
+   "name": "full_ENTRAPMENT_severe",
+   "ok": true,
+   "got": 3,
+   "expected": 3
+  },
+  {
+   "name": "full_ENTRAPMENT_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_ENTRAPMENT_coal_n",
+   "ok": true,
+   "got": 354,
+   "expected": 354
+  },
+  {
+   "name": "main_INNUMDATION_n",
+   "ok": true,
+   "got": 137,
+   "expected": 137
+  },
+  {
+   "name": "main_INNUMDATION_share",
+   "ok": true,
+   "got": 1.64,
+   "expected": 1.64
+  },
+  {
+   "name": "main_INNUMDATION_share_ci",
+   "ok": true,
+   "got": [
+    1.39,
+    1.93
+   ],
+   "expected": [
+    1.39,
+    1.93
+   ]
+  },
+  {
+   "name": "main_INNUMDATION_noinj_n",
+   "ok": true,
+   "got": 116,
+   "expected": 116
+  },
+  {
+   "name": "main_INNUMDATION_noinj_pct",
+   "ok": true,
+   "got": 84.67,
+   "expected": 84.67
+  },
+  {
+   "name": "main_INNUMDATION_noinj_ci",
+   "ok": true,
+   "got": [
+    77.7,
+    89.75
+   ],
+   "expected": [
+    77.7,
+    89.75
+   ]
+  },
+  {
+   "name": "main_INNUMDATION_injury_n",
+   "ok": true,
+   "got": 21,
+   "expected": 21
+  },
+  {
+   "name": "main_INNUMDATION_injury_pct",
+   "ok": true,
+   "got": 15.33,
+   "expected": 15.33
+  },
+  {
+   "name": "main_INNUMDATION_severe",
+   "ok": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "main_INNUMDATION_severe_pct",
+   "ok": true,
+   "got": 0.73,
+   "expected": 0.73
+  },
+  {
+   "name": "main_INNUMDATION_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_INNUMDATION_coal_n",
+   "ok": true,
+   "got": 85,
+   "expected": 85
+  },
+  {
+   "name": "main_INNUMDATION_coal_pct",
+   "ok": true,
+   "got": 62.04,
+   "expected": 62.04
+  },
+  {
+   "name": "main_INNUMDATION_y2013",
+   "ok": true,
+   "got": 14,
+   "expected": 14
+  },
+  {
+   "name": "main_INNUMDATION_y2024",
+   "ok": true,
+   "got": 10,
+   "expected": 10
+  },
+  {
+   "name": "main_INNUMDATION_change",
+   "ok": true,
+   "got": -28.6,
+   "expected": -28.6
+  },
+  {
+   "name": "full_INNUMDATION_n",
+   "ok": true,
+   "got": 427,
+   "expected": 427
+  },
+  {
+   "name": "full_INNUMDATION_share",
+   "ok": true,
+   "got": 1.21,
+   "expected": 1.21
+  },
+  {
+   "name": "full_INNUMDATION_noinj_n",
+   "ok": true,
+   "got": 379,
+   "expected": 379
+  },
+  {
+   "name": "full_INNUMDATION_severe",
+   "ok": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "full_INNUMDATION_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_INNUMDATION_coal_n",
+   "ok": true,
+   "got": 306,
+   "expected": 306
+  },
+  {
+   "name": "main_OFFSITE INJURY_n",
+   "ok": true,
+   "got": 98,
+   "expected": 98
+  },
+  {
+   "name": "main_OFFSITE INJURY_share",
+   "ok": true,
+   "got": 1.17,
+   "expected": 1.17
+  },
+  {
+   "name": "main_OFFSITE INJURY_share_ci",
+   "ok": true,
+   "got": [
+    0.96,
+    1.42
+   ],
+   "expected": [
+    0.96,
+    1.42
+   ]
+  },
+  {
+   "name": "main_OFFSITE INJURY_noinj_n",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_OFFSITE INJURY_noinj_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_OFFSITE INJURY_noinj_ci",
+   "ok": true,
+   "got": [
+    0.0,
+    3.77
+   ],
+   "expected": [
+    0.0,
+    3.77
+   ]
+  },
+  {
+   "name": "main_OFFSITE INJURY_injury_n",
+   "ok": true,
+   "got": 81,
+   "expected": 81
+  },
+  {
+   "name": "main_OFFSITE INJURY_injury_pct",
+   "ok": true,
+   "got": 82.65,
+   "expected": 82.65
+  },
+  {
+   "name": "main_OFFSITE INJURY_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_OFFSITE INJURY_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_OFFSITE INJURY_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_OFFSITE INJURY_coal_n",
+   "ok": true,
+   "got": 32,
+   "expected": 32
+  },
+  {
+   "name": "main_OFFSITE INJURY_coal_pct",
+   "ok": true,
+   "got": 32.65,
+   "expected": 32.65
+  },
+  {
+   "name": "main_OFFSITE INJURY_y2013",
+   "ok": true,
+   "got": 7,
+   "expected": 7
+  },
+  {
+   "name": "main_OFFSITE INJURY_y2024",
+   "ok": true,
+   "got": 7,
+   "expected": 7
+  },
+  {
+   "name": "main_OFFSITE INJURY_change",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "full_OFFSITE INJURY_n",
+   "ok": true,
+   "got": 330,
+   "expected": 330
+  },
+  {
+   "name": "full_OFFSITE INJURY_share",
+   "ok": true,
+   "got": 0.93,
+   "expected": 0.93
+  },
+  {
+   "name": "full_OFFSITE INJURY_noinj_n",
+   "ok": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "full_OFFSITE INJURY_severe",
+   "ok": true,
+   "got": 2,
+   "expected": 2
+  },
+  {
+   "name": "full_OFFSITE INJURY_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_OFFSITE INJURY_coal_n",
+   "ok": true,
+   "got": 114,
+   "expected": 114
+  },
+  {
+   "name": "main_OUTBURST_n",
+   "ok": true,
+   "got": 41,
+   "expected": 41
+  },
+  {
+   "name": "main_OUTBURST_share",
+   "ok": true,
+   "got": 0.49,
+   "expected": 0.49
+  },
+  {
+   "name": "main_OUTBURST_share_ci",
+   "ok": true,
+   "got": [
+    0.36,
+    0.66
+   ],
+   "expected": [
+    0.36,
+    0.66
+   ]
+  },
+  {
+   "name": "main_OUTBURST_noinj_n",
+   "ok": true,
+   "got": 32,
+   "expected": 32
+  },
+  {
+   "name": "main_OUTBURST_noinj_pct",
+   "ok": true,
+   "got": 78.05,
+   "expected": 78.05
+  },
+  {
+   "name": "main_OUTBURST_noinj_ci",
+   "ok": true,
+   "got": [
+    63.29,
+    88.0
+   ],
+   "expected": [
+    63.29,
+    88.0
+   ]
+  },
+  {
+   "name": "main_OUTBURST_injury_n",
+   "ok": true,
+   "got": 9,
+   "expected": 9
+  },
+  {
+   "name": "main_OUTBURST_injury_pct",
+   "ok": true,
+   "got": 21.95,
+   "expected": 21.95
+  },
+  {
+   "name": "main_OUTBURST_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_OUTBURST_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_OUTBURST_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_OUTBURST_coal_n",
+   "ok": true,
+   "got": 19,
+   "expected": 19
+  },
+  {
+   "name": "main_OUTBURST_coal_pct",
+   "ok": true,
+   "got": 46.34,
+   "expected": 46.34
+  },
+  {
+   "name": "main_OUTBURST_y2013",
+   "ok": true,
+   "got": 7,
+   "expected": 7
+  },
+  {
+   "name": "main_OUTBURST_y2024",
+   "ok": true,
+   "got": 2,
+   "expected": 2
+  },
+  {
+   "name": "main_OUTBURST_change",
+   "ok": true,
+   "got": -71.4,
+   "expected": -71.4
+  },
+  {
+   "name": "full_OUTBURST_n",
+   "ok": true,
+   "got": 196,
+   "expected": 196
+  },
+  {
+   "name": "full_OUTBURST_share",
+   "ok": true,
+   "got": 0.55,
+   "expected": 0.55
+  },
+  {
+   "name": "full_OUTBURST_noinj_n",
+   "ok": true,
+   "got": 152,
+   "expected": 152
+  },
+  {
+   "name": "full_OUTBURST_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_OUTBURST_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_OUTBURST_coal_n",
+   "ok": true,
+   "got": 119,
+   "expected": 119
+  },
+  {
+   "name": "main_EXPLOSIVES_n",
+   "ok": true,
+   "got": 39,
+   "expected": 39
+  },
+  {
+   "name": "main_EXPLOSIVES_share",
+   "ok": true,
+   "got": 0.47,
+   "expected": 0.47
+  },
+  {
+   "name": "main_EXPLOSIVES_share_ci",
+   "ok": true,
+   "got": [
+    0.34,
+    0.64
+   ],
+   "expected": [
+    0.34,
+    0.64
+   ]
+  },
+  {
+   "name": "main_EXPLOSIVES_noinj_n",
+   "ok": true,
+   "got": 26,
+   "expected": 26
+  },
+  {
+   "name": "main_EXPLOSIVES_noinj_pct",
+   "ok": true,
+   "got": 66.67,
+   "expected": 66.67
+  },
+  {
+   "name": "main_EXPLOSIVES_noinj_ci",
+   "ok": true,
+   "got": [
+    50.98,
+    79.37
+   ],
+   "expected": [
+    50.98,
+    79.37
+   ]
+  },
+  {
+   "name": "main_EXPLOSIVES_injury_n",
+   "ok": true,
+   "got": 11,
+   "expected": 11
+  },
+  {
+   "name": "main_EXPLOSIVES_injury_pct",
+   "ok": true,
+   "got": 28.21,
+   "expected": 28.21
+  },
+  {
+   "name": "main_EXPLOSIVES_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_EXPLOSIVES_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_EXPLOSIVES_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_EXPLOSIVES_coal_n",
+   "ok": true,
+   "got": 5,
+   "expected": 5
+  },
+  {
+   "name": "main_EXPLOSIVES_coal_pct",
+   "ok": true,
+   "got": 12.82,
+   "expected": 12.82
+  },
+  {
+   "name": "main_EXPLOSIVES_y2013",
+   "ok": true,
+   "got": 9,
+   "expected": 9
+  },
+  {
+   "name": "main_EXPLOSIVES_y2024",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_EXPLOSIVES_change",
+   "ok": true,
+   "got": -100.0,
+   "expected": -100.0
+  },
+  {
+   "name": "full_EXPLOSIVES_n",
+   "ok": true,
+   "got": 111,
+   "expected": 111
+  },
+  {
+   "name": "full_EXPLOSIVES_share",
+   "ok": true,
+   "got": 0.31,
+   "expected": 0.31
+  },
+  {
+   "name": "full_EXPLOSIVES_noinj_n",
+   "ok": true,
+   "got": 72,
+   "expected": 72
+  },
+  {
+   "name": "full_EXPLOSIVES_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_EXPLOSIVES_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_EXPLOSIVES_coal_n",
+   "ok": true,
+   "got": 35,
+   "expected": 35
+  },
+  {
+   "name": "main_IMPOUNDING DAM_n",
+   "ok": true,
+   "got": 20,
+   "expected": 20
+  },
+  {
+   "name": "main_IMPOUNDING DAM_share",
+   "ok": true,
+   "got": 0.24,
+   "expected": 0.24
+  },
+  {
+   "name": "main_IMPOUNDING DAM_share_ci",
+   "ok": true,
+   "got": [
+    0.15,
+    0.37
+   ],
+   "expected": [
+    0.15,
+    0.37
+   ]
+  },
+  {
+   "name": "main_IMPOUNDING DAM_noinj_n",
+   "ok": true,
+   "got": 20,
+   "expected": 20
+  },
+  {
+   "name": "main_IMPOUNDING DAM_noinj_pct",
+   "ok": true,
+   "got": 100.0,
+   "expected": 100.0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_noinj_ci",
+   "ok": true,
+   "got": [
+    83.89,
+    100.0
+   ],
+   "expected": [
+    83.89,
+    100.0
+   ]
+  },
+  {
+   "name": "main_IMPOUNDING DAM_injury_n",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_injury_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_severe_pct",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_coal_n",
+   "ok": true,
+   "got": 6,
+   "expected": 6
+  },
+  {
+   "name": "main_IMPOUNDING DAM_coal_pct",
+   "ok": true,
+   "got": 30.0,
+   "expected": 30.0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_y2013",
+   "ok": true,
+   "got": 2,
+   "expected": 2
+  },
+  {
+   "name": "main_IMPOUNDING DAM_y2024",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "main_IMPOUNDING DAM_change",
+   "ok": true,
+   "got": -100.0,
+   "expected": -100.0
+  },
+  {
+   "name": "full_IMPOUNDING DAM_n",
+   "ok": true,
+   "got": 58,
+   "expected": 58
+  },
+  {
+   "name": "full_IMPOUNDING DAM_share",
+   "ok": true,
+   "got": 0.16,
+   "expected": 0.16
+  },
+  {
+   "name": "full_IMPOUNDING DAM_noinj_n",
+   "ok": true,
+   "got": 54,
+   "expected": 54
+  },
+  {
+   "name": "full_IMPOUNDING DAM_severe",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_IMPOUNDING DAM_fatal",
+   "ok": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "full_IMPOUNDING DAM_coal_n",
+   "ok": true,
+   "got": 17,
+   "expected": 17
+  },
+  {
+   "name": "trend_ROOF FALL_count_pct",
+   "ok": true,
+   "got": -6.598,
+   "expected": -6.598
+  },
+  {
+   "name": "trend_ROOF FALL_count_ci",
+   "ok": true,
+   "got": [
+    -7.64,
+    -5.544
+   ],
+   "expected": [
+    -7.64,
+    -5.544
+   ]
+  },
+  {
+   "name": "trend_ROOF FALL_count_p",
+   "ok": true,
+   "got": 8.883065781067462e-33,
+   "expected": 8.883065781067462e-33
+  },
+  {
+   "name": "trend_ROOF FALL_rate_pct",
+   "ok": true,
+   "got": -5.398,
+   "expected": -5.398
+  },
+  {
+   "name": "trend_ROOF FALL_rate_ci",
+   "ok": true,
+   "got": [
+    -6.439,
+    -4.345
+   ],
+   "expected": [
+    -6.439,
+    -4.345
+   ]
+  },
+  {
+   "name": "trend_ROOF FALL_rate_p",
+   "ok": true,
+   "got": 8.340500581242255e-23,
+   "expected": 8.340500581242255e-23
+  },
+  {
+   "name": "trend_ROOF FALL_ols_pct",
+   "ok": true,
+   "got": -4.96,
+   "expected": -4.96
+  },
+  {
+   "name": "trend_ROOF FALL_ols_r2",
+   "ok": true,
+   "got": 0.7066,
+   "expected": 0.7066
+  },
+  {
+   "name": "trend_SERIOUS INJURY_count_pct",
+   "ok": true,
+   "got": -5.376,
+   "expected": -5.376
+  },
+  {
+   "name": "trend_SERIOUS INJURY_count_ci",
+   "ok": true,
+   "got": [
+    -6.642,
+    -4.092
+   ],
+   "expected": [
+    -6.642,
+    -4.092
+   ]
+  },
+  {
+   "name": "trend_SERIOUS INJURY_count_p",
+   "ok": true,
+   "got": 9.02993512314009e-16,
+   "expected": 9.02993512314009e-16
+  },
+  {
+   "name": "trend_SERIOUS INJURY_rate_pct",
+   "ok": true,
+   "got": -4.194,
+   "expected": -4.194
+  },
+  {
+   "name": "trend_SERIOUS INJURY_rate_ci",
+   "ok": true,
+   "got": [
+    -5.458,
+    -2.913
+   ],
+   "expected": [
+    -5.458,
+    -2.913
+   ]
+  },
+  {
+   "name": "trend_SERIOUS INJURY_rate_p",
+   "ok": true,
+   "got": 2.579583387009074e-10,
+   "expected": 2.579583387009074e-10
+  },
+  {
+   "name": "trend_SERIOUS INJURY_ols_pct",
+   "ok": true,
+   "got": -3.743,
+   "expected": -3.743
+  },
+  {
+   "name": "trend_SERIOUS INJURY_ols_r2",
+   "ok": true,
+   "got": 0.5209,
+   "expected": 0.5209
+  },
+  {
+   "name": "trend_HOISTING_count_pct",
+   "ok": true,
+   "got": -4.568,
+   "expected": -4.568
+  },
+  {
+   "name": "trend_HOISTING_count_ci",
+   "ok": true,
+   "got": [
+    -5.892,
+    -3.225
+   ],
+   "expected": [
+    -5.892,
+    -3.225
+   ]
+  },
+  {
+   "name": "trend_HOISTING_count_p",
+   "ok": true,
+   "got": 5.4008812973998045e-11,
+   "expected": 5.4008812973998045e-11
+  },
+  {
+   "name": "trend_HOISTING_rate_pct",
+   "ok": true,
+   "got": -3.399,
+   "expected": -3.399
+  },
+  {
+   "name": "trend_HOISTING_rate_ci",
+   "ok": true,
+   "got": [
+    -4.721,
+    -2.059
+   ],
+   "expected": [
+    -4.721,
+    -2.059
+   ]
+  },
+  {
+   "name": "trend_HOISTING_rate_p",
+   "ok": true,
+   "got": 8.637708679364257e-07,
+   "expected": 8.637708679364257e-07
+  },
+  {
+   "name": "trend_HOISTING_ols_pct",
+   "ok": true,
+   "got": -3.343,
+   "expected": -3.343
+  },
+  {
+   "name": "trend_HOISTING_ols_r2",
+   "ok": true,
+   "got": 0.4436,
+   "expected": 0.4436
+  },
+  {
+   "name": "trend_MINE FIRE_count_pct",
+   "ok": true,
+   "got": 2.613,
+   "expected": 2.613
+  },
+  {
+   "name": "trend_MINE FIRE_count_ci",
+   "ok": true,
+   "got": [
+    0.617,
+    4.649
+   ],
+   "expected": [
+    0.617,
+    4.649
+   ]
+  },
+  {
+   "name": "trend_MINE FIRE_count_p",
+   "ok": true,
+   "got": 0.010076894931014251,
+   "expected": 0.010076894931014251
+  },
+  {
+   "name": "trend_MINE FIRE_rate_pct",
+   "ok": true,
+   "got": 3.659,
+   "expected": 3.659
+  },
+  {
+   "name": "trend_MINE FIRE_rate_ci",
+   "ok": true,
+   "got": [
+    1.671,
+    5.686
+   ],
+   "expected": [
+    1.671,
+    5.686
+   ]
+  },
+  {
+   "name": "trend_MINE FIRE_rate_p",
+   "ok": true,
+   "got": 0.0002762764769391459,
+   "expected": 0.0002762764769391459
+  },
+  {
+   "name": "trend_MINE FIRE_ols_pct",
+   "ok": true,
+   "got": 3.786,
+   "expected": 3.786
+  },
+  {
+   "name": "trend_MINE FIRE_ols_r2",
+   "ok": true,
+   "got": 0.4177,
+   "expected": 0.4177
+  },
+  {
+   "name": "trend_DEATH_count_pct",
+   "ok": true,
+   "got": -0.944,
+   "expected": -0.944
+  },
+  {
+   "name": "trend_DEATH_count_ci",
+   "ok": true,
+   "got": [
+    -3.77,
+    1.965
+   ],
+   "expected": [
+    -3.77,
+    1.965
+   ]
+  },
+  {
+   "name": "trend_DEATH_count_p",
+   "ok": true,
+   "got": 0.5207778855497062,
+   "expected": 0.5207778855497062
+  },
+  {
+   "name": "trend_DEATH_rate_pct",
+   "ok": true,
+   "got": 0.165,
+   "expected": 0.165
+  },
+  {
+   "name": "trend_DEATH_rate_ci",
+   "ok": true,
+   "got": [
+    -2.653,
+    3.065
+   ],
+   "expected": [
+    -2.653,
+    3.065
+   ]
+  },
+  {
+   "name": "trend_DEATH_rate_p",
+   "ok": true,
+   "got": 0.9097405779041866,
+   "expected": 0.9097405779041866
+  },
+  {
+   "name": "trend_DEATH_ols_pct",
+   "ok": true,
+   "got": 0.31,
+   "expected": 0.31
+  },
+  {
+   "name": "trend_DEATH_ols_r2",
+   "ok": true,
+   "got": 0.0043,
+   "expected": 0.0043
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_count_pct",
+   "ok": true,
+   "got": -8.33,
+   "expected": -8.33
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_count_ci",
+   "ok": true,
+   "got": [
+    -11.85,
+    -4.67
+   ],
+   "expected": [
+    -11.85,
+    -4.67
+   ]
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_count_p",
+   "ok": true,
+   "got": 1.3336749773201554e-05,
+   "expected": 1.3336749773201554e-05
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_rate_pct",
+   "ok": true,
+   "got": -7.105,
+   "expected": -7.105
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_rate_ci",
+   "ok": true,
+   "got": [
+    -10.623,
+    -3.448
+   ],
+   "expected": [
+    -10.623,
+    -3.448
+   ]
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_rate_p",
+   "ok": true,
+   "got": 0.00018301881129475912,
+   "expected": 0.00018301881129475912
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_ols_pct",
+   "ok": true,
+   "got": -6.284,
+   "expected": -6.284
+  },
+  {
+   "name": "trend_GAS OF DUST IGNITION_ols_r2",
+   "ok": true,
+   "got": 0.3575,
+   "expected": 0.3575
+  },
+  {
+   "name": "trend_ENTRAPMENT_count_pct",
+   "ok": true,
+   "got": -5.773,
+   "expected": -5.773
+  },
+  {
+   "name": "trend_ENTRAPMENT_count_ci",
+   "ok": true,
+   "got": [
+    -8.282,
+    -3.196
+   ],
+   "expected": [
+    -8.282,
+    -3.196
+   ]
+  },
+  {
+   "name": "trend_ENTRAPMENT_count_p",
+   "ok": true,
+   "got": 1.5703152713439213e-05,
+   "expected": 1.5703152713439213e-05
+  },
+  {
+   "name": "trend_ENTRAPMENT_rate_pct",
+   "ok": true,
+   "got": -4.586,
+   "expected": -4.586
+  },
+  {
+   "name": "trend_ENTRAPMENT_rate_ci",
+   "ok": true,
+   "got": [
+    -7.091,
+    -2.012
+   ],
+   "expected": [
+    -7.091,
+    -2.012
+   ]
+  },
+  {
+   "name": "trend_ENTRAPMENT_rate_p",
+   "ok": true,
+   "got": 0.000545904594893993,
+   "expected": 0.000545904594893993
+  },
+  {
+   "name": "trend_ENTRAPMENT_ols_pct",
+   "ok": true,
+   "got": -4.444,
+   "expected": -4.444
+  },
+  {
+   "name": "trend_ENTRAPMENT_ols_r2",
+   "ok": true,
+   "got": 0.4629,
+   "expected": 0.4629
+  },
+  {
+   "name": "trend_INNUMDATION_count_pct",
+   "ok": true,
+   "got": -1.188,
+   "expected": -1.188
+  },
+  {
+   "name": "trend_INNUMDATION_count_ci",
+   "ok": true,
+   "got": [
+    -5.869,
+    3.726
+   ],
+   "expected": [
+    -5.869,
+    3.726
+   ]
+  },
+  {
+   "name": "trend_INNUMDATION_count_p",
+   "ok": true,
+   "got": 0.6294312954506922,
+   "expected": 0.6294312954506922
+  },
+  {
+   "name": "trend_INNUMDATION_rate_pct",
+   "ok": true,
+   "got": -0.074,
+   "expected": -0.074
+  },
+  {
+   "name": "trend_INNUMDATION_rate_ci",
+   "ok": true,
+   "got": [
+    -4.743,
+    4.823
+   ],
+   "expected": [
+    -4.743,
+    4.823
+   ]
+  },
+  {
+   "name": "trend_INNUMDATION_rate_p",
+   "ok": true,
+   "got": 0.9756469633655696,
+   "expected": 0.9756469633655696
+  },
+  {
+   "name": "trend_INNUMDATION_ols_pct",
+   "ok": true,
+   "got": -0.762,
+   "expected": -0.762
+  },
+  {
+   "name": "trend_INNUMDATION_ols_r2",
+   "ok": true,
+   "got": 0.01,
+   "expected": 0.01
+  },
+  {
+   "name": "n_ge_100_list",
+   "ok": true,
+   "got": [
+    "DEATH",
+    "ENTRAPMENT",
+    "GAS OF DUST IGNITION",
+    "HOISTING",
+    "INNUMDATION",
+    "MINE FIRE",
+    "ROOF FALL",
+    "SERIOUS INJURY"
+   ],
+   "expected": [
+    "DEATH",
+    "ENTRAPMENT",
+    "GAS OF DUST IGNITION",
+    "HOISTING",
+    "INNUMDATION",
+    "MINE FIRE",
+    "ROOF FALL",
+    "SERIOUS INJURY"
+   ]
+  },
+  {
+   "name": "n_lt_100_list",
+   "ok": true,
+   "got": [
+    "EXPLOSIVES",
+    "IMPOUNDING DAM",
+    "OFFSITE INJURY",
+    "OUTBURST"
+   ],
+   "expected": [
+    "EXPLOSIVES",
+    "IMPOUNDING DAM",
+    "OFFSITE INJURY",
+    "OUTBURST"
+   ]
+  },
+  {
+   "name": "total_main_pc_pct",
+   "ok": true,
+   "got": -4.733,
+   "expected": -4.733
+  },
+  {
+   "name": "total_main_pc_p",
+   "ok": true,
+   "got": 4.2010719103623675e-52,
+   "expected": 4.2010719103623675e-52
+  },
+  {
+   "name": "total_main_pr_pct",
+   "ok": true,
+   "got": -3.561,
+   "expected": -3.561
+  },
+  {
+   "name": "total_main_pr_p",
+   "ok": true,
+   "got": 1.0335994796660508e-30,
+   "expected": 1.0335994796660508e-30
+  },
+  {
+   "name": "total_main_ols_pct",
+   "ok": true,
+   "got": -4.352,
+   "expected": -4.352
+  },
+  {
+   "name": "total_main_ols_r2",
+   "ok": true,
+   "got": 0.6629,
+   "expected": 0.6629
+  },
+  {
+   "name": "total_main_rate_2013",
+   "ok": true,
+   "got": 0.376,
+   "expected": 0.376
+  },
+  {
+   "name": "total_main_rate_2024",
+   "ok": true,
+   "got": 0.262,
+   "expected": 0.262
+  },
+  {
+   "name": "total_main_count_2013",
+   "ok": true,
+   "got": 949,
+   "expected": 949
+  },
+  {
+   "name": "total_main_count_2024",
+   "ok": true,
+   "got": 594,
+   "expected": 594
+  },
+  {
+   "name": "total_main_inj_trend",
+   "ok": true,
+   "got": -5.25,
+   "expected": -5.25
+  },
+  {
+   "name": "total_main_sev_trend",
+   "ok": true,
+   "got": -1.279,
+   "expected": -1.279
+  },
+  {
+   "name": "total_main_fat_trend",
+   "ok": true,
+   "got": -0.944,
+   "expected": -0.944
+  },
+  {
+   "name": "ni_overall_pct",
+   "ok": true,
+   "got": 70.16,
+   "expected": 70.16
+  },
+  {
+   "name": "ni_overall_ci",
+   "ok": true,
+   "got": [
+    69.17,
+    71.13
+   ],
+   "expected": [
+    69.17,
+    71.13
+   ]
+  },
+  {
+   "name": "ni_chi2",
+   "ok": true,
+   "got": 7506.763,
+   "expected": 7506.763
+  },
+  {
+   "name": "ni_chi2_df",
+   "ok": true,
+   "got": 11,
+   "expected": 11
+  },
+  {
+   "name": "ni_chi2_p",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "ni_cramers_v",
+   "ok": true,
+   "got": 0.9466,
+   "expected": 0.9466
+  },
+  {
+   "name": "ni_min_expected",
+   "ok": true,
+   "got": 5.969,
+   "expected": 5.969
+  },
+  {
+   "name": "ni_year_2013_n",
+   "ok": true,
+   "got": 949,
+   "expected": 949
+  },
+  {
+   "name": "ni_year_2013_k",
+   "ok": true,
+   "got": 623,
+   "expected": 623
+  },
+  {
+   "name": "ni_year_2013_pct",
+   "ok": true,
+   "got": 65.65,
+   "expected": 65.65
+  },
+  {
+   "name": "ni_year_2013_ci",
+   "ok": true,
+   "got": [
+    62.57,
+    68.6
+   ],
+   "expected": [
+    62.57,
+    68.6
+   ]
+  },
+  {
+   "name": "ni_year_2014_n",
+   "ok": true,
+   "got": 1025,
+   "expected": 1025
+  },
+  {
+   "name": "ni_year_2014_k",
+   "ok": true,
+   "got": 732,
+   "expected": 732
+  },
+  {
+   "name": "ni_year_2014_pct",
+   "ok": true,
+   "got": 71.41,
+   "expected": 71.41
+  },
+  {
+   "name": "ni_year_2014_ci",
+   "ok": true,
+   "got": [
+    68.57,
+    74.1
+   ],
+   "expected": [
+    68.57,
+    74.1
+   ]
+  },
+  {
+   "name": "ni_year_2015_n",
+   "ok": true,
+   "got": 826,
+   "expected": 826
+  },
+  {
+   "name": "ni_year_2015_k",
+   "ok": true,
+   "got": 596,
+   "expected": 596
+  },
+  {
+   "name": "ni_year_2015_pct",
+   "ok": true,
+   "got": 72.15,
+   "expected": 72.15
+  },
+  {
+   "name": "ni_year_2015_ci",
+   "ok": true,
+   "got": [
+    69.0,
+    75.1
+   ],
+   "expected": [
+    69.0,
+    75.1
+   ]
+  },
+  {
+   "name": "ni_year_2016_n",
+   "ok": true,
+   "got": 664,
+   "expected": 664
+  },
+  {
+   "name": "ni_year_2016_k",
+   "ok": true,
+   "got": 465,
+   "expected": 465
+  },
+  {
+   "name": "ni_year_2016_pct",
+   "ok": true,
+   "got": 70.03,
+   "expected": 70.03
+  },
+  {
+   "name": "ni_year_2016_ci",
+   "ok": true,
+   "got": [
+    66.44,
+    73.39
+   ],
+   "expected": [
+    66.44,
+    73.39
+   ]
+  },
+  {
+   "name": "ni_year_2017_n",
+   "ok": true,
+   "got": 644,
+   "expected": 644
+  },
+  {
+   "name": "ni_year_2017_k",
+   "ok": true,
+   "got": 451,
+   "expected": 451
+  },
+  {
+   "name": "ni_year_2017_pct",
+   "ok": true,
+   "got": 70.03,
+   "expected": 70.03
+  },
+  {
+   "name": "ni_year_2017_ci",
+   "ok": true,
+   "got": [
+    66.38,
+    73.44
+   ],
+   "expected": [
+    66.38,
+    73.44
+   ]
+  },
+  {
+   "name": "ni_year_2018_n",
+   "ok": true,
+   "got": 634,
+   "expected": 634
+  },
+  {
+   "name": "ni_year_2018_k",
+   "ok": true,
+   "got": 464,
+   "expected": 464
+  },
+  {
+   "name": "ni_year_2018_pct",
+   "ok": true,
+   "got": 73.19,
+   "expected": 73.19
+  },
+  {
+   "name": "ni_year_2018_ci",
+   "ok": true,
+   "got": [
+    69.61,
+    76.49
+   ],
+   "expected": [
+    69.61,
+    76.49
+   ]
+  },
+  {
+   "name": "ni_year_2019_n",
+   "ok": true,
+   "got": 661,
+   "expected": 661
+  },
+  {
+   "name": "ni_year_2019_k",
+   "ok": true,
+   "got": 474,
+   "expected": 474
+  },
+  {
+   "name": "ni_year_2019_pct",
+   "ok": true,
+   "got": 71.71,
+   "expected": 71.71
+  },
+  {
+   "name": "ni_year_2019_ci",
+   "ok": true,
+   "got": [
+    68.16,
+    75.01
+   ],
+   "expected": [
+    68.16,
+    75.01
+   ]
+  },
+  {
+   "name": "ni_year_2020_n",
+   "ok": true,
+   "got": 556,
+   "expected": 556
+  },
+  {
+   "name": "ni_year_2020_k",
+   "ok": true,
+   "got": 393,
+   "expected": 393
+  },
+  {
+   "name": "ni_year_2020_pct",
+   "ok": true,
+   "got": 70.68,
+   "expected": 70.68
+  },
+  {
+   "name": "ni_year_2020_ci",
+   "ok": true,
+   "got": [
+    66.77,
+    74.31
+   ],
+   "expected": [
+    66.77,
+    74.31
+   ]
+  },
+  {
+   "name": "ni_year_2021_n",
+   "ok": true,
+   "got": 577,
+   "expected": 577
+  },
+  {
+   "name": "ni_year_2021_k",
+   "ok": true,
+   "got": 400,
+   "expected": 400
+  },
+  {
+   "name": "ni_year_2021_pct",
+   "ok": true,
+   "got": 69.32,
+   "expected": 69.32
+  },
+  {
+   "name": "ni_year_2021_ci",
+   "ok": true,
+   "got": [
+    65.44,
+    72.95
+   ],
+   "expected": [
+    65.44,
+    72.95
+   ]
+  },
+  {
+   "name": "ni_year_2022_n",
+   "ok": true,
+   "got": 632,
+   "expected": 632
+  },
+  {
+   "name": "ni_year_2022_k",
+   "ok": true,
+   "got": 440,
+   "expected": 440
+  },
+  {
+   "name": "ni_year_2022_pct",
+   "ok": true,
+   "got": 69.62,
+   "expected": 69.62
+  },
+  {
+   "name": "ni_year_2022_ci",
+   "ok": true,
+   "got": [
+    65.93,
+    73.08
+   ],
+   "expected": [
+    65.93,
+    73.08
+   ]
+  },
+  {
+   "name": "ni_year_2023_n",
+   "ok": true,
+   "got": 615,
+   "expected": 615
+  },
+  {
+   "name": "ni_year_2023_k",
+   "ok": true,
+   "got": 414,
+   "expected": 414
+  },
+  {
+   "name": "ni_year_2023_pct",
+   "ok": true,
+   "got": 67.32,
+   "expected": 67.32
+  },
+  {
+   "name": "ni_year_2023_ci",
+   "ok": true,
+   "got": [
+    63.51,
+    70.91
+   ],
+   "expected": [
+    63.51,
+    70.91
+   ]
+  },
+  {
+   "name": "ni_year_2024_n",
+   "ok": true,
+   "got": 594,
+   "expected": 594
+  },
+  {
+   "name": "ni_year_2024_k",
+   "ok": true,
+   "got": 425,
+   "expected": 425
+  },
+  {
+   "name": "ni_year_2024_pct",
+   "ok": true,
+   "got": 71.55,
+   "expected": 71.55
+  },
+  {
+   "name": "ni_year_2024_ci",
+   "ok": true,
+   "got": [
+    67.79,
+    75.03
+   ],
+   "expected": [
+    67.79,
+    75.03
+   ]
+  },
+  {
+   "name": "ratio_2000_marked",
+   "ok": true,
+   "got": 2788,
+   "expected": 2788
+  },
+  {
+   "name": "ratio_2000_allinj",
+   "ok": true,
+   "got": 16901,
+   "expected": 16901
+  },
+  {
+   "name": "ratio_2000_ratio",
+   "ok": true,
+   "got": 0.165,
+   "expected": 0.165
+  },
+  {
+   "name": "ratio_2001_marked",
+   "ok": true,
+   "got": 2773,
+   "expected": 2773
+  },
+  {
+   "name": "ratio_2001_allinj",
+   "ok": true,
+   "got": 15679,
+   "expected": 15679
+  },
+  {
+   "name": "ratio_2001_ratio",
+   "ok": true,
+   "got": 0.177,
+   "expected": 0.177
+  },
+  {
+   "name": "ratio_2002_marked",
+   "ok": true,
+   "got": 2492,
+   "expected": 2492
+  },
+  {
+   "name": "ratio_2002_allinj",
+   "ok": true,
+   "got": 14326,
+   "expected": 14326
+  },
+  {
+   "name": "ratio_2002_ratio",
+   "ok": true,
+   "got": 0.174,
+   "expected": 0.174
+  },
+  {
+   "name": "ratio_2003_marked",
+   "ok": true,
+   "got": 2076,
+   "expected": 2076
+  },
+  {
+   "name": "ratio_2003_allinj",
+   "ok": true,
+   "got": 12125,
+   "expected": 12125
+  },
+  {
+   "name": "ratio_2003_ratio",
+   "ok": true,
+   "got": 0.171,
+   "expected": 0.171
+  },
+  {
+   "name": "ratio_2004_marked",
+   "ok": true,
+   "got": 2195,
+   "expected": 2195
+  },
+  {
+   "name": "ratio_2004_allinj",
+   "ok": true,
+   "got": 12490,
+   "expected": 12490
+  },
+  {
+   "name": "ratio_2004_ratio",
+   "ok": true,
+   "got": 0.176,
+   "expected": 0.176
+  },
+  {
+   "name": "ratio_2005_marked",
+   "ok": true,
+   "got": 1990,
+   "expected": 1990
+  },
+  {
+   "name": "ratio_2005_allinj",
+   "ok": true,
+   "got": 12931,
+   "expected": 12931
+  },
+  {
+   "name": "ratio_2005_ratio",
+   "ok": true,
+   "got": 0.154,
+   "expected": 0.154
+  },
+  {
+   "name": "ratio_2006_marked",
+   "ok": true,
+   "got": 2120,
+   "expected": 2120
+  },
+  {
+   "name": "ratio_2006_allinj",
+   "ok": true,
+   "got": 12478,
+   "expected": 12478
+  },
+  {
+   "name": "ratio_2006_ratio",
+   "ok": true,
+   "got": 0.17,
+   "expected": 0.17
+  },
+  {
+   "name": "ratio_2007_marked",
+   "ok": true,
+   "got": 2313,
+   "expected": 2313
+  },
+  {
+   "name": "ratio_2007_allinj",
+   "ok": true,
+   "got": 12091,
+   "expected": 12091
+  },
+  {
+   "name": "ratio_2007_ratio",
+   "ok": true,
+   "got": 0.191,
+   "expected": 0.191
+  },
+  {
+   "name": "ratio_2008_marked",
+   "ok": true,
+   "got": 2081,
+   "expected": 2081
+  },
+  {
+   "name": "ratio_2008_allinj",
+   "ok": true,
+   "got": 11568,
+   "expected": 11568
+  },
+  {
+   "name": "ratio_2008_ratio",
+   "ok": true,
+   "got": 0.18,
+   "expected": 0.18
+  },
+  {
+   "name": "ratio_2009_marked",
+   "ok": true,
+   "got": 1625,
+   "expected": 1625
+  },
+  {
+   "name": "ratio_2009_allinj",
+   "ok": true,
+   "got": 9280,
+   "expected": 9280
+  },
+  {
+   "name": "ratio_2009_ratio",
+   "ok": true,
+   "got": 0.175,
+   "expected": 0.175
+  },
+  {
+   "name": "ratio_2010_marked",
+   "ok": true,
+   "got": 1764,
+   "expected": 1764
+  },
+  {
+   "name": "ratio_2010_allinj",
+   "ok": true,
+   "got": 8993,
+   "expected": 8993
+  },
+  {
+   "name": "ratio_2010_ratio",
+   "ok": true,
+   "got": 0.196,
+   "expected": 0.196
+  },
+  {
+   "name": "ratio_2011_marked",
+   "ok": true,
+   "got": 1675,
+   "expected": 1675
+  },
+  {
+   "name": "ratio_2011_allinj",
+   "ok": true,
+   "got": 9414,
+   "expected": 9414
+  },
+  {
+   "name": "ratio_2011_ratio",
+   "ok": true,
+   "got": 0.178,
+   "expected": 0.178
+  },
+  {
+   "name": "ratio_2012_marked",
+   "ok": true,
+   "got": 1134,
+   "expected": 1134
+  },
+  {
+   "name": "ratio_2012_allinj",
+   "ok": true,
+   "got": 8938,
+   "expected": 8938
+  },
+  {
+   "name": "ratio_2012_ratio",
+   "ok": true,
+   "got": 0.127,
+   "expected": 0.127
+  },
+  {
+   "name": "ratio_2013_marked",
+   "ok": true,
+   "got": 949,
+   "expected": 949
+  },
+  {
+   "name": "ratio_2013_allinj",
+   "ok": true,
+   "got": 8660,
+   "expected": 8660
+  },
+  {
+   "name": "ratio_2013_ratio",
+   "ok": true,
+   "got": 0.11,
+   "expected": 0.11
+  },
+  {
+   "name": "ratio_2014_marked",
+   "ok": true,
+   "got": 1025,
+   "expected": 1025
+  },
+  {
+   "name": "ratio_2014_allinj",
+   "ok": true,
+   "got": 8350,
+   "expected": 8350
+  },
+  {
+   "name": "ratio_2014_ratio",
+   "ok": true,
+   "got": 0.123,
+   "expected": 0.123
+  },
+  {
+   "name": "ratio_2015_marked",
+   "ok": true,
+   "got": 826,
+   "expected": 826
+  },
+  {
+   "name": "ratio_2015_allinj",
+   "ok": true,
+   "got": 7334,
+   "expected": 7334
+  },
+  {
+   "name": "ratio_2015_ratio",
+   "ok": true,
+   "got": 0.113,
+   "expected": 0.113
+  },
+  {
+   "name": "ratio_2016_marked",
+   "ok": true,
+   "got": 664,
+   "expected": 664
+  },
+  {
+   "name": "ratio_2016_allinj",
+   "ok": true,
+   "got": 6335,
+   "expected": 6335
+  },
+  {
+   "name": "ratio_2016_ratio",
+   "ok": true,
+   "got": 0.105,
+   "expected": 0.105
+  },
+  {
+   "name": "ratio_2017_marked",
+   "ok": true,
+   "got": 644,
+   "expected": 644
+  },
+  {
+   "name": "ratio_2017_allinj",
+   "ok": true,
+   "got": 6287,
+   "expected": 6287
+  },
+  {
+   "name": "ratio_2017_ratio",
+   "ok": true,
+   "got": 0.102,
+   "expected": 0.102
+  },
+  {
+   "name": "ratio_2018_marked",
+   "ok": true,
+   "got": 634,
+   "expected": 634
+  },
+  {
+   "name": "ratio_2018_allinj",
+   "ok": true,
+   "got": 6179,
+   "expected": 6179
+  },
+  {
+   "name": "ratio_2018_ratio",
+   "ok": true,
+   "got": 0.103,
+   "expected": 0.103
+  },
+  {
+   "name": "ratio_2019_marked",
+   "ok": true,
+   "got": 661,
+   "expected": 661
+  },
+  {
+   "name": "ratio_2019_allinj",
+   "ok": true,
+   "got": 6145,
+   "expected": 6145
+  },
+  {
+   "name": "ratio_2019_ratio",
+   "ok": true,
+   "got": 0.108,
+   "expected": 0.108
+  },
+  {
+   "name": "ratio_2020_marked",
+   "ok": true,
+   "got": 556,
+   "expected": 556
+  },
+  {
+   "name": "ratio_2020_allinj",
+   "ok": true,
+   "got": 4834,
+   "expected": 4834
+  },
+  {
+   "name": "ratio_2020_ratio",
+   "ok": true,
+   "got": 0.115,
+   "expected": 0.115
+  },
+  {
+   "name": "ratio_2021_marked",
+   "ok": true,
+   "got": 577,
+   "expected": 577
+  },
+  {
+   "name": "ratio_2021_allinj",
+   "ok": true,
+   "got": 5114,
+   "expected": 5114
+  },
+  {
+   "name": "ratio_2021_ratio",
+   "ok": true,
+   "got": 0.113,
+   "expected": 0.113
+  },
+  {
+   "name": "ratio_2022_marked",
+   "ok": true,
+   "got": 632,
+   "expected": 632
+  },
+  {
+   "name": "ratio_2022_allinj",
+   "ok": true,
+   "got": 5354,
+   "expected": 5354
+  },
+  {
+   "name": "ratio_2022_ratio",
+   "ok": true,
+   "got": 0.118,
+   "expected": 0.118
+  },
+  {
+   "name": "ratio_2023_marked",
+   "ok": true,
+   "got": 615,
+   "expected": 615
+  },
+  {
+   "name": "ratio_2023_allinj",
+   "ok": true,
+   "got": 5501,
+   "expected": 5501
+  },
+  {
+   "name": "ratio_2023_ratio",
+   "ok": true,
+   "got": 0.112,
+   "expected": 0.112
+  },
+  {
+   "name": "ratio_2024_marked",
+   "ok": true,
+   "got": 594,
+   "expected": 594
+  },
+  {
+   "name": "ratio_2024_allinj",
+   "ok": true,
+   "got": 5414,
+   "expected": 5414
+  },
+  {
+   "name": "ratio_2024_ratio",
+   "ok": true,
+   "got": 0.11,
+   "expected": 0.11
+  },
+  {
+   "name": "ratio_trend_main_pct",
+   "ok": true,
+   "got": 0.082,
+   "expected": 0.082
+  },
+  {
+   "name": "ratio_trend_main_p",
+   "ok": true,
+   "got": 0.8677331018692266,
+   "expected": 0.8677331018692266
+  },
+  {
+   "name": "cm_full_2000_2024_coal_n",
+   "ok": true,
+   "got": 25464,
+   "expected": 25464
+  },
+  {
+   "name": "cm_full_2000_2024_coal_rfirst",
+   "ok": true,
+   "got": 2.542,
+   "expected": 2.542
+  },
+  {
+   "name": "cm_full_2000_2024_coal_rlast",
+   "ok": true,
+   "got": 0.637,
+   "expected": 0.637
+  },
+  {
+   "name": "cm_full_2000_2024_coal_pr_pct",
+   "ok": true,
+   "got": -7.013,
+   "expected": -7.013
+  },
+  {
+   "name": "cm_full_2000_2024_coal_pr_p",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "cm_main_2013_2024_coal_n",
+   "ok": true,
+   "got": 5001,
+   "expected": 5001
+  },
+  {
+   "name": "cm_main_2013_2024_coal_rfirst",
+   "ok": true,
+   "got": 0.688,
+   "expected": 0.688
+  },
+  {
+   "name": "cm_main_2013_2024_coal_rlast",
+   "ok": true,
+   "got": 0.637,
+   "expected": 0.637
+  },
+  {
+   "name": "cm_main_2013_2024_coal_pr_pct",
+   "ok": true,
+   "got": -1.327,
+   "expected": -1.327
+  },
+  {
+   "name": "cm_main_2013_2024_coal_pr_p",
+   "ok": true,
+   "got": 0.0009225255235142489,
+   "expected": 0.0009225255235142489
+  },
+  {
+   "name": "cm_full_2000_2024_metal_nonmetal_n",
+   "ok": true,
+   "got": 9939,
+   "expected": 9939
+  },
+  {
+   "name": "cm_full_2000_2024_metal_nonmetal_rfirst",
+   "ok": true,
+   "got": 0.418,
+   "expected": 0.418
+  },
+  {
+   "name": "cm_full_2000_2024_metal_nonmetal_rlast",
+   "ok": true,
+   "got": 0.155,
+   "expected": 0.155
+  },
+  {
+   "name": "cm_full_2000_2024_metal_nonmetal_pr_pct",
+   "ok": true,
+   "got": -4.318,
+   "expected": -4.318
+  },
+  {
+   "name": "cm_full_2000_2024_metal_nonmetal_pr_p",
+   "ok": true,
+   "got": 1.6439750716642557e-212,
+   "expected": 1.6439750716642557e-212
+  },
+  {
+   "name": "cm_main_2013_2024_metal_nonmetal_n",
+   "ok": true,
+   "got": 3376,
+   "expected": 3376
+  },
+  {
+   "name": "cm_main_2013_2024_metal_nonmetal_rfirst",
+   "ok": true,
+   "got": 0.2,
+   "expected": 0.2
+  },
+  {
+   "name": "cm_main_2013_2024_metal_nonmetal_rlast",
+   "ok": true,
+   "got": 0.155,
+   "expected": 0.155
+  },
+  {
+   "name": "cm_main_2013_2024_metal_nonmetal_pr_pct",
+   "ok": true,
+   "got": -1.82,
+   "expected": -1.82
+  },
+  {
+   "name": "cm_main_2013_2024_metal_nonmetal_pr_p",
+   "ok": true,
+   "got": 0.00021924472840857679,
+   "expected": 0.00021924472840857679
+  },
+  {
+   "name": "cm_chi2",
+   "ok": true,
+   "got": 1961.672,
+   "expected": 1961.672
+  },
+  {
+   "name": "cm_df",
+   "ok": true,
+   "got": 11,
+   "expected": 11
+  },
+  {
+   "name": "cm_p",
+   "ok": true,
+   "got": 0.0,
+   "expected": 0.0
+  },
+  {
+   "name": "cm_v",
+   "ok": true,
+   "got": 0.4839,
+   "expected": 0.4839
+  },
+  {
+   "name": "cm_marked_coal_share",
+   "ok": true,
+   "got": 71.93,
+   "expected": 71.93
+  },
+  {
+   "name": "cm_unmarked_coal_share",
+   "ok": true,
+   "got": 43.29,
+   "expected": 43.29
+  },
+  {
+   "name": "cm_main_marked_coal_share",
+   "ok": true,
+   "got": 59.7,
+   "expected": 59.7
+  },
+  {
+   "name": "cm_main_unmarked_coal_share",
+   "ok": true,
+   "got": 39.34,
+   "expected": 39.34
+  },
+  {
+   "name": "cm_top5_COAL",
+   "ok": true,
+   "got": [
+    "ROOF FALL",
+    "HOISTING",
+    "SERIOUS INJURY",
+    "MINE FIRE",
+    "ENTRAPMENT"
+   ],
+   "expected": [
+    "ROOF FALL",
+    "HOISTING",
+    "SERIOUS INJURY",
+    "MINE FIRE",
+    "ENTRAPMENT"
+   ]
+  },
+  {
+   "name": "cm_top5_METAL_NONMETAL",
+   "ok": true,
+   "got": [
+    "SERIOUS INJURY",
+    "HOISTING",
+    "MINE FIRE",
+    "ENTRAPMENT",
+    "DEATH"
+   ],
+   "expected": [
+    "SERIOUS INJURY",
+    "HOISTING",
+    "MINE FIRE",
+    "ENTRAPMENT",
+    "DEATH"
+   ]
+  },
+  {
+   "name": "bp_count_2000",
+   "ok": true,
+   "got": 2788,
+   "expected": 2788
+  },
+  {
+   "name": "bp_count_2024",
+   "ok": true,
+   "got": 594,
+   "expected": 594
+  },
+  {
+   "name": "bp_change",
+   "ok": true,
+   "got": -78.7,
+   "expected": -78.7
+  },
+  {
+   "name": "bp_rate_2000",
+   "ok": true,
+   "got": 1.043,
+   "expected": 1.043
+  },
+  {
+   "name": "bp_rate_2024",
+   "ok": true,
+   "got": 0.262,
+   "expected": 0.262
+  },
+  {
+   "name": "bp_ols_pct",
+   "ok": true,
+   "got": -7.472,
+   "expected": -7.472
+  },
+  {
+   "name": "bp_ols_p",
+   "ok": true,
+   "got": 2.1124568263144154e-14,
+   "expected": 2.1124568263144154e-14
+  },
+  {
+   "name": "bp_ols_r2",
+   "ok": true,
+   "got": 0.9246,
+   "expected": 0.9246
+  },
+  {
+   "name": "bp_poisson_pct",
+   "ok": true,
+   "got": -7.316,
+   "expected": -7.316
+  },
+  {
+   "name": "bp_rate_poisson_pct",
+   "ok": true,
+   "got": -6.534,
+   "expected": -6.534
+  },
+  {
+   "name": "bp_allinj_2000",
+   "ok": true,
+   "got": 16901,
+   "expected": 16901
+  },
+  {
+   "name": "bp_allinj_2024",
+   "ok": true,
+   "got": 5414,
+   "expected": 5414
+  },
+  {
+   "name": "bp_allinj_ols",
+   "ok": true,
+   "got": -4.982,
+   "expected": -4.982
+  },
+  {
+   "name": "bp02_SERIOUS INJURY_before",
+   "ok": true,
+   "got": 853,
+   "expected": 853
+  },
+  {
+   "name": "bp02_SERIOUS INJURY_after",
+   "ok": true,
+   "got": 480,
+   "expected": 480
+  },
+  {
+   "name": "bp02_SERIOUS INJURY_delta",
+   "ok": true,
+   "got": -373,
+   "expected": -373
+  },
+  {
+   "name": "bp02_ROOF FALL_before",
+   "ok": true,
+   "got": 1202,
+   "expected": 1202
+  },
+  {
+   "name": "bp02_ROOF FALL_after",
+   "ok": true,
+   "got": 1179,
+   "expected": 1179
+  },
+  {
+   "name": "bp02_ROOF FALL_delta",
+   "ok": true,
+   "got": -23,
+   "expected": -23
+  },
+  {
+   "name": "bp02_DEATH_before",
+   "ok": true,
+   "got": 68,
+   "expected": 68
+  },
+  {
+   "name": "bp02_DEATH_after",
+   "ok": true,
+   "got": 56,
+   "expected": 56
+  },
+  {
+   "name": "bp02_DEATH_delta",
+   "ok": true,
+   "got": -12,
+   "expected": -12
+  },
+  {
+   "name": "bp02_notmarked",
+   "ok": true,
+   "got": 13484,
+   "expected": 13484
+  },
+  {
+   "name": "bp02_nvf_after",
+   "ok": true,
+   "got": 2354,
+   "expected": 2354
+  },
+  {
+   "name": "bp11_ROOF FALL_before",
+   "ok": true,
+   "got": 804,
+   "expected": 804
+  },
+  {
+   "name": "bp11_ROOF FALL_after",
+   "ok": true,
+   "got": 456,
+   "expected": 456
+  },
+  {
+   "name": "bp11_SERIOUS INJURY_before",
+   "ok": true,
+   "got": 389,
+   "expected": 389
+  },
+  {
+   "name": "bp11_SERIOUS INJURY_after",
+   "ok": true,
+   "got": 310,
+   "expected": 310
+  },
+  {
+   "name": "bp11_HOISTING_before",
+   "ok": true,
+   "got": 240,
+   "expected": 240
+  },
+  {
+   "name": "bp11_HOISTING_after",
+   "ok": true,
+   "got": 165,
+   "expected": 165
+  },
+  {
+   "name": "bp11_MINE FIRE_before",
+   "ok": true,
+   "got": 74,
+   "expected": 74
+  },
+  {
+   "name": "bp11_MINE FIRE_after",
+   "ok": true,
+   "got": 51,
+   "expected": 51
+  },
+  {
+   "name": "bp11_DEATH_before",
+   "ok": true,
+   "got": 36,
+   "expected": 36
+  },
+  {
+   "name": "bp11_DEATH_after",
+   "ok": true,
+   "got": 36,
+   "expected": 36
+  },
+  {
+   "name": "bp11_GAS OF DUST IGNITION_before",
+   "ok": true,
+   "got": 44,
+   "expected": 44
+  },
+  {
+   "name": "bp11_GAS OF DUST IGNITION_after",
+   "ok": true,
+   "got": 38,
+   "expected": 38
+  },
+  {
+   "name": "bp11_ENTRAPMENT_before",
+   "ok": true,
+   "got": 36,
+   "expected": 36
+  },
+  {
+   "name": "bp11_ENTRAPMENT_after",
+   "ok": true,
+   "got": 34,
+   "expected": 34
+  },
+  {
+   "name": "bp11_INNUMDATION_before",
+   "ok": true,
+   "got": 18,
+   "expected": 18
+  },
+  {
+   "name": "bp11_INNUMDATION_after",
+   "ok": true,
+   "got": 15,
+   "expected": 15
+  },
+  {
+   "name": "bp11_OFFSITE INJURY_before",
+   "ok": true,
+   "got": 12,
+   "expected": 12
+  },
+  {
+   "name": "bp11_OFFSITE INJURY_after",
+   "ok": true,
+   "got": 14,
+   "expected": 14
+  },
+  {
+   "name": "bp11_OUTBURST_before",
+   "ok": true,
+   "got": 15,
+   "expected": 15
+  },
+  {
+   "name": "bp11_OUTBURST_after",
+   "ok": true,
+   "got": 8,
+   "expected": 8
+  },
+  {
+   "name": "bp11_EXPLOSIVES_before",
+   "ok": true,
+   "got": 4,
+   "expected": 4
+  },
+  {
+   "name": "bp11_EXPLOSIVES_after",
+   "ok": true,
+   "got": 2,
+   "expected": 2
+  },
+  {
+   "name": "bp11_IMPOUNDING DAM_before",
+   "ok": true,
+   "got": 3,
+   "expected": 3
+  },
+  {
+   "name": "bp11_IMPOUNDING DAM_after",
+   "ok": true,
+   "got": 5,
+   "expected": 5
+  },
+  {
+   "name": "bp11_ROOF FALL_coal_before",
+   "ok": true,
+   "got": 784,
+   "expected": 784
+  },
+  {
+   "name": "bp11_ROOF FALL_coal_after",
+   "ok": true,
+   "got": 439,
+   "expected": 439
+  },
+  {
+   "name": "bp11_ROOF FALL_metal_before",
+   "ok": true,
+   "got": 20,
+   "expected": 20
+  },
+  {
+   "name": "bp11_ROOF FALL_metal_after",
+   "ok": true,
+   "got": 17,
+   "expected": 17
+  },
+  {
+   "name": "bp11_SERIOUS INJURY_coal_before",
+   "ok": true,
+   "got": 225,
+   "expected": 225
+  },
+  {
+   "name": "bp11_SERIOUS INJURY_coal_after",
+   "ok": true,
+   "got": 163,
+   "expected": 163
+  },
+  {
+   "name": "bp11_SERIOUS INJURY_metal_before",
+   "ok": true,
+   "got": 164,
+   "expected": 164
+  },
+  {
+   "name": "bp11_SERIOUS INJURY_metal_after",
+   "ok": true,
+   "got": 147,
+   "expected": 147
+  },
+  {
+   "name": "bp11_total_before",
+   "ok": true,
+   "got": 1675,
+   "expected": 1675
+  },
+  {
+   "name": "bp11_total_after",
+   "ok": true,
+   "got": 1134,
+   "expected": 1134
+  },
+  {
+   "name": "bp_direction_mismatch_count",
+   "ok": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "bp_direction_mismatch_cat",
+   "ok": true,
+   "got": "ENTRAPMENT",
+   "expected": "ENTRAPMENT"
+  },
+  {
+   "name": "mf_series",
+   "ok": true,
+   "got": [
+    61,
+    75,
+    49,
+    65,
+    56,
+    67,
+    102,
+    60,
+    73,
+    65,
+    82,
+    84
+   ],
+   "expected": [
+    61,
+    75,
+    49,
+    65,
+    56,
+    67,
+    102,
+    60,
+    73,
+    65,
+    82,
+    84
+   ]
+  },
+  {
+   "name": "mf_n",
+   "ok": true,
+   "got": 839,
+   "expected": 839
+  },
+  {
+   "name": "mf_coal",
+   "ok": true,
+   "got": 419,
+   "expected": 419
+  },
+  {
+   "name": "mf_metal",
+   "ok": true,
+   "got": 420,
+   "expected": 420
+  },
+  {
+   "name": "mf_noinj",
+   "ok": true,
+   "got": 822,
+   "expected": 822
+  },
+  {
+   "name": "mf_count_trend",
+   "ok": true,
+   "got": 2.613,
+   "expected": 2.613
+  },
+  {
+   "name": "mf_rate_trend",
+   "ok": true,
+   "got": 3.659,
+   "expected": 3.659
+  },
+  {
+   "name": "s1_n",
+   "ok": true,
+   "got": 7821,
+   "expected": 7821
+  },
+  {
+   "name": "s1_pc",
+   "ok": true,
+   "got": -4.545,
+   "expected": -4.545
+  },
+  {
+   "name": "s1_pr",
+   "ok": true,
+   "got": -3.487,
+   "expected": -3.487
+  },
+  {
+   "name": "s2_n",
+   "ok": true,
+   "got": 7783,
+   "expected": 7783
+  },
+  {
+   "name": "s2_pc",
+   "ok": true,
+   "got": -5.269,
+   "expected": -5.269
+  },
+  {
+   "name": "s2_pr",
+   "ok": true,
+   "got": -3.808,
+   "expected": -3.808
+  },
+  {
+   "name": "s3_n",
+   "ok": true,
+   "got": 23079,
+   "expected": 23079
+  },
+  {
+   "name": "s3_pc",
+   "ok": true,
+   "got": -8.48,
+   "expected": -8.48
+  },
+  {
+   "name": "s3_pr",
+   "ok": true,
+   "got": -7.149,
+   "expected": -7.149
+  },
+  {
+   "name": "S4_coal_only_n",
+   "ok": true,
+   "got": 5001,
+   "expected": 5001
+  },
+  {
+   "name": "S4_coal_only_pr_pct",
+   "ok": true,
+   "got": -1.327,
+   "expected": -1.327
+  },
+  {
+   "name": "S4_coal_only_pc_pct",
+   "ok": true,
+   "got": -7.074,
+   "expected": -7.074
+  },
+  {
+   "name": "S4_metal_only_n",
+   "ok": true,
+   "got": 3376,
+   "expected": 3376
+  },
+  {
+   "name": "S4_metal_only_pr_pct",
+   "ok": true,
+   "got": -1.82,
+   "expected": -1.82
+  },
+  {
+   "name": "S4_metal_only_pc_pct",
+   "ok": true,
+   "got": -1.226,
+   "expected": -1.226
+  },
+  {
+   "name": "s5_n",
+   "ok": true,
+   "got": 1759,
+   "expected": 1759
+  },
+  {
+   "name": "s5_pct",
+   "ok": true,
+   "got": 21.0,
+   "expected": 21.0
+  },
+  {
+   "name": "s5_ci",
+   "ok": true,
+   "got": [
+    20.14,
+    21.88
+   ],
+   "expected": [
+    20.14,
+    21.88
+   ]
+  },
+  {
+   "name": "s6_missing_full",
+   "ok": true,
+   "got": 5,
+   "expected": 5
+  },
+  {
+   "name": "s6_n",
+   "ok": true,
+   "got": 35398,
+   "expected": 35398
+  },
+  {
+   "name": "s6_noinj",
+   "ok": true,
+   "got": 69.79,
+   "expected": 69.79
+  },
+  {
+   "name": "s6_inj",
+   "ok": true,
+   "got": 29.62,
+   "expected": 29.62
+  },
+  {
+   "name": "s7_n",
+   "ok": true,
+   "got": 8277,
+   "expected": 8277
+  },
+  {
+   "name": "s7_pc",
+   "ok": true,
+   "got": -4.632,
+   "expected": -4.632
+  },
+  {
+   "name": "s7_pr",
+   "ok": true,
+   "got": -3.462,
+   "expected": -3.462
+  },
+  {
+   "name": "s7_rf_share",
+   "ok": true,
+   "got": 31.99,
+   "expected": 31.99
+  },
+  {
+   "name": "s8_share_2013",
+   "ok": true,
+   "got": 9.91,
+   "expected": 9.91
+  },
+  {
+   "name": "s8_share_2024",
+   "ok": true,
+   "got": 9.91,
+   "expected": 9.91
+  },
+  {
+   "name": "s8_pct",
+   "ok": true,
+   "got": 0.163,
+   "expected": 0.163
+  },
+  {
+   "name": "ys_2013_n",
+   "ok": true,
+   "got": 949,
+   "expected": 949
+  },
+  {
+   "name": "ys_2013_noinj",
+   "ok": true,
+   "got": 623,
+   "expected": 623
+  },
+  {
+   "name": "ys_2013_share",
+   "ok": true,
+   "got": 65.65,
+   "expected": 65.65
+  },
+  {
+   "name": "ys_2013_rate",
+   "ok": true,
+   "got": 0.376,
+   "expected": 0.376
+  },
+  {
+   "name": "ys_2013_sev",
+   "ok": true,
+   "got": 48,
+   "expected": 48
+  },
+  {
+   "name": "ys_2013_fat",
+   "ok": true,
+   "got": 41,
+   "expected": 41
+  },
+  {
+   "name": "ys_2013_all",
+   "ok": true,
+   "got": 9581,
+   "expected": 9581
+  },
+  {
+   "name": "ys_2014_n",
+   "ok": true,
+   "got": 1025,
+   "expected": 1025
+  },
+  {
+   "name": "ys_2014_noinj",
+   "ok": true,
+   "got": 732,
+   "expected": 732
+  },
+  {
+   "name": "ys_2014_share",
+   "ok": true,
+   "got": 71.41,
+   "expected": 71.41
+  },
+  {
+   "name": "ys_2014_rate",
+   "ok": true,
+   "got": 0.41,
+   "expected": 0.41
+  },
+  {
+   "name": "ys_2014_sev",
+   "ok": true,
+   "got": 51,
+   "expected": 51
+  },
+  {
+   "name": "ys_2014_fat",
+   "ok": true,
+   "got": 42,
+   "expected": 42
+  },
+  {
+   "name": "ys_2014_all",
+   "ok": true,
+   "got": 9420,
+   "expected": 9420
+  },
+  {
+   "name": "ys_2015_n",
+   "ok": true,
+   "got": 826,
+   "expected": 826
+  },
+  {
+   "name": "ys_2015_noinj",
+   "ok": true,
+   "got": 596,
+   "expected": 596
+  },
+  {
+   "name": "ys_2015_share",
+   "ok": true,
+   "got": 72.15,
+   "expected": 72.15
+  },
+  {
+   "name": "ys_2015_rate",
+   "ok": true,
+   "got": 0.349,
+   "expected": 0.349
+  },
+  {
+   "name": "ys_2015_sev",
+   "ok": true,
+   "got": 38,
+   "expected": 38
+  },
+  {
+   "name": "ys_2015_fat",
+   "ok": true,
+   "got": 29,
+   "expected": 29
+  },
+  {
+   "name": "ys_2015_all",
+   "ok": true,
+   "got": 8239,
+   "expected": 8239
+  },
+  {
+   "name": "ys_2016_n",
+   "ok": true,
+   "got": 664,
+   "expected": 664
+  },
+  {
+   "name": "ys_2016_noinj",
+   "ok": true,
+   "got": 465,
+   "expected": 465
+  },
+  {
+   "name": "ys_2016_share",
+   "ok": true,
+   "got": 70.03,
+   "expected": 70.03
+  },
+  {
+   "name": "ys_2016_rate",
+   "ok": true,
+   "got": 0.306,
+   "expected": 0.306
+  },
+  {
+   "name": "ys_2016_sev",
+   "ok": true,
+   "got": 31,
+   "expected": 31
+  },
+  {
+   "name": "ys_2016_fat",
+   "ok": true,
+   "got": 25,
+   "expected": 25
+  },
+  {
+   "name": "ys_2016_all",
+   "ok": true,
+   "got": 7067,
+   "expected": 7067
+  },
+  {
+   "name": "ys_2017_n",
+   "ok": true,
+   "got": 644,
+   "expected": 644
+  },
+  {
+   "name": "ys_2017_noinj",
+   "ok": true,
+   "got": 451,
+   "expected": 451
+  },
+  {
+   "name": "ys_2017_share",
+   "ok": true,
+   "got": 70.03,
+   "expected": 70.03
+  },
+  {
+   "name": "ys_2017_rate",
+   "ok": true,
+   "got": 0.288,
+   "expected": 0.288
+  },
+  {
+   "name": "ys_2017_sev",
+   "ok": true,
+   "got": 33,
+   "expected": 33
+  },
+  {
+   "name": "ys_2017_fat",
+   "ok": true,
+   "got": 28,
+   "expected": 28
+  },
+  {
+   "name": "ys_2017_all",
+   "ok": true,
+   "got": 6984,
+   "expected": 6984
+  },
+  {
+   "name": "ys_2018_n",
+   "ok": true,
+   "got": 634,
+   "expected": 634
+  },
+  {
+   "name": "ys_2018_noinj",
+   "ok": true,
+   "got": 464,
+   "expected": 464
+  },
+  {
+   "name": "ys_2018_share",
+   "ok": true,
+   "got": 73.19,
+   "expected": 73.19
+  },
+  {
+   "name": "ys_2018_rate",
+   "ok": true,
+   "got": 0.274,
+   "expected": 0.274
+  },
+  {
+   "name": "ys_2018_sev",
+   "ok": true,
+   "got": 35,
+   "expected": 35
+  },
+  {
+   "name": "ys_2018_fat",
+   "ok": true,
+   "got": 28,
+   "expected": 28
+  },
+  {
+   "name": "ys_2018_all",
+   "ok": true,
+   "got": 6863,
+   "expected": 6863
+  },
+  {
+   "name": "ys_2019_n",
+   "ok": true,
+   "got": 661,
+   "expected": 661
+  },
+  {
+   "name": "ys_2019_noinj",
+   "ok": true,
+   "got": 474,
+   "expected": 474
+  },
+  {
+   "name": "ys_2019_share",
+   "ok": true,
+   "got": 71.71,
+   "expected": 71.71
+  },
+  {
+   "name": "ys_2019_rate",
+   "ok": true,
+   "got": 0.286,
+   "expected": 0.286
+  },
+  {
+   "name": "ys_2019_sev",
+   "ok": true,
+   "got": 40,
+   "expected": 40
+  },
+  {
+   "name": "ys_2019_fat",
+   "ok": true,
+   "got": 27,
+   "expected": 27
+  },
+  {
+   "name": "ys_2019_all",
+   "ok": true,
+   "got": 6824,
+   "expected": 6824
+  },
+  {
+   "name": "ys_2020_n",
+   "ok": true,
+   "got": 556,
+   "expected": 556
+  },
+  {
+   "name": "ys_2020_noinj",
+   "ok": true,
+   "got": 393,
+   "expected": 393
+  },
+  {
+   "name": "ys_2020_share",
+   "ok": true,
+   "got": 70.68,
+   "expected": 70.68
+  },
+  {
+   "name": "ys_2020_rate",
+   "ok": true,
+   "got": 0.271,
+   "expected": 0.271
+  },
+  {
+   "name": "ys_2020_sev",
+   "ok": true,
+   "got": 40,
+   "expected": 40
+  },
+  {
+   "name": "ys_2020_fat",
+   "ok": true,
+   "got": 29,
+   "expected": 29
+  },
+  {
+   "name": "ys_2020_all",
+   "ok": true,
+   "got": 5391,
+   "expected": 5391
+  },
+  {
+   "name": "ys_2021_n",
+   "ok": true,
+   "got": 577,
+   "expected": 577
+  },
+  {
+   "name": "ys_2021_noinj",
+   "ok": true,
+   "got": 400,
+   "expected": 400
+  },
+  {
+   "name": "ys_2021_share",
+   "ok": true,
+   "got": 69.32,
+   "expected": 69.32
+  },
+  {
+   "name": "ys_2021_rate",
+   "ok": true,
+   "got": 0.279,
+   "expected": 0.279
+  },
+  {
+   "name": "ys_2021_sev",
+   "ok": true,
+   "got": 45,
+   "expected": 45
+  },
+  {
+   "name": "ys_2021_fat",
+   "ok": true,
+   "got": 38,
+   "expected": 38
+  },
+  {
+   "name": "ys_2021_all",
+   "ok": true,
+   "got": 5676,
+   "expected": 5676
+  },
+  {
+   "name": "ys_2022_n",
+   "ok": true,
+   "got": 632,
+   "expected": 632
+  },
+  {
+   "name": "ys_2022_noinj",
+   "ok": true,
+   "got": 440,
+   "expected": 440
+  },
+  {
+   "name": "ys_2022_share",
+   "ok": true,
+   "got": 69.62,
+   "expected": 69.62
+  },
+  {
+   "name": "ys_2022_rate",
+   "ok": true,
+   "got": 0.289,
+   "expected": 0.289
+  },
+  {
+   "name": "ys_2022_sev",
+   "ok": true,
+   "got": 33,
+   "expected": 33
+  },
+  {
+   "name": "ys_2022_fat",
+   "ok": true,
+   "got": 30,
+   "expected": 30
+  },
+  {
+   "name": "ys_2022_all",
+   "ok": true,
+   "got": 5980,
+   "expected": 5980
+  },
+  {
+   "name": "ys_2023_n",
+   "ok": true,
+   "got": 615,
+   "expected": 615
+  },
+  {
+   "name": "ys_2023_noinj",
+   "ok": true,
+   "got": 414,
+   "expected": 414
+  },
+  {
+   "name": "ys_2023_share",
+   "ok": true,
+   "got": 67.32,
+   "expected": 67.32
+  },
+  {
+   "name": "ys_2023_rate",
+   "ok": true,
+   "got": 0.272,
+   "expected": 0.272
+  },
+  {
+   "name": "ys_2023_sev",
+   "ok": true,
+   "got": 44,
+   "expected": 44
+  },
+  {
+   "name": "ys_2023_fat",
+   "ok": true,
+   "got": 40,
+   "expected": 40
+  },
+  {
+   "name": "ys_2023_all",
+   "ok": true,
+   "got": 6093,
+   "expected": 6093
+  },
+  {
+   "name": "ys_2024_n",
+   "ok": true,
+   "got": 594,
+   "expected": 594
+  },
+  {
+   "name": "ys_2024_noinj",
+   "ok": true,
+   "got": 425,
+   "expected": 425
+  },
+  {
+   "name": "ys_2024_share",
+   "ok": true,
+   "got": 71.55,
+   "expected": 71.55
+  },
+  {
+   "name": "ys_2024_rate",
+   "ok": true,
+   "got": 0.262,
+   "expected": 0.262
+  },
+  {
+   "name": "ys_2024_sev",
+   "ok": true,
+   "got": 35,
+   "expected": 35
+  },
+  {
+   "name": "ys_2024_fat",
+   "ok": true,
+   "got": 28,
+   "expected": 28
+  },
+  {
+   "name": "ys_2024_all",
+   "ok": true,
+   "got": 5992,
+   "expected": 5992
+  },
+  {
+   "name": "md_token_8,377",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_35,403",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_265,442",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_70.16",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_5,877",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_2,389",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_5.65",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_59.70",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_31.61",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_21.68",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_20.03",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_10.02",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_4.60",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_2.65",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_5.42",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_1.64",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| ROOF FALL | 2,648",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| SERIOUS INJURY | 1,816",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| HOISTING | 1,678",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| MINE FIRE | 839",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| DEATH | 385",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| GAS OF DUST IGNITION | 222",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| ENTRAPMENT | 454",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| INNUMDATION | 137",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| OFFSITE INJURY | 98",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| OUTBURST | 41",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| EXPLOSIVES | 39",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_| IMPOUNDING DAM | 20",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_-4.733",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_-3.561",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_97.97",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_99.13",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_70.68",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_-7.472",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_-7.316",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_-6.534",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_-37.4",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_5,451,046,635",
+   "ok": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "md_token_2020 年标记事件 556 条",
+   "ok": true,
+   "got": true,
+   "expected": true
+  }
+ ]
+}
