@@ -32,7 +32,7 @@ SHA-256 of every file in this repository except this manifest itself (GitHub con
 | `manuscript/2026-12-26-MSHA法定立即报告-可行性与查新简报.md` | 18,216 | 994c82dc4bc7f4c1758ed30d5d86868e6ce27d628cea2952de6942fccef85ba9 |
 | `manuscript/Manuscript_zh_v3_中国安全科学学报.md` | 49,883 | 0c9d47b48334fd7000de583660ac7a34be09e83ec3c559187882d32e9030efee |
 | `manuscript/Numbers_traceability.md` | 23,232 | 18afc187dbe0a8c062928137a442605b9c31bd323ab5a6f14a8f4af0796de656 |
-| `manuscript/Quality_gate_report.md` | 292 | 5d8c8eddb9ecf08ec2839553c043641cfcceb3eba1aaa3bcfd5964ef02ad2920 |
+| `manuscript/Quality_gate_report.md` | 292 | 0d01b5237cdbdddd32104ff71a93bcc256c6d16eae079e29e18b2d7f837d6bda |
 | `manuscript/Revision_notes_v3.md` | 6,883 | 93789e841bd36731f0344a5384e2a4b3901743f072a2e0af9a54b8aec60503f7 |
 | `manuscript/STROBE清单_中文核对版.md` | 14,444 | 2272a6c5f33251958cb2649e9f30d100eac508d41e9605a6176b4f14db71a38d |
 | `manuscript/创新性评估.md` | 20,157 | d909fd9bbf3c599a47d5a76a8ec2f198a64547ce21d3589e581f8d6404ea1f5b |
