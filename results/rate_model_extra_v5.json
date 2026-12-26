@@ -1,0 +1,140 @@
+{
+  "years": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "mine_fire_series": [
+    61,
+    75,
+    49,
+    65,
+    56,
+    67,
+    102,
+    60,
+    73,
+    65,
+    82,
+    84
+  ],
+  "main": {
+    "n_years": 12,
+    "poisson_annual_change_pct": 3.659,
+    "poisson_p": 0.0002762764769391459,
+    "poisson_p_bonferroni8": 0.002210211815513167,
+    "deviance": 20.409,
+    "df_resid": 10,
+    "p_deviance": 0.02561116207933252,
+    "phi": 2.0409,
+    "quasi_annual_change_pct": 3.659,
+    "quasi_p_t": 0.029085415469457778,
+    "quasi_p_t_bonferroni8": 0.23268332375566222,
+    "negative_binomial": {
+      "ok": true,
+      "annual_change_pct": 3.682,
+      "ci95_pct": [
+        1.062,
+        6.371
+      ],
+      "p": 0.005632464666543682,
+      "p_bonferroni8": 0.04505971733234945,
+      "alpha": 0.0102
+    }
+  },
+  "excl_2019": {
+    "n_years": 11,
+    "poisson_annual_change_pct": 3.593,
+    "poisson_p": 0.00046170098741030445,
+    "poisson_p_bonferroni8": 0.0036936078992824356,
+    "deviance": 8.434,
+    "df_resid": 9,
+    "p_deviance": 0.4910286462406641,
+    "phi": 0.9372,
+    "quasi_annual_change_pct": 3.593,
+    "quasi_p_t": 0.005592993058338086,
+    "quasi_p_t_bonferroni8": 0.04474394446670469,
+    "negative_binomial": {
+      "ok": true,
+      "annual_change_pct": 3.593,
+      "ci95_pct": [
+        1.566,
+        5.66
+      ],
+      "p": 0.0004617457443269985,
+      "p_bonferroni8": 0.003693965954615988,
+      "alpha": 0.0
+    }
+  },
+  "excl_2024": {
+    "n_years": 11,
+    "poisson_annual_change_pct": 3.715,
+    "poisson_p": 0.0013640132464821423,
+    "poisson_p_bonferroni8": 0.010912105971857138,
+    "deviance": 20.4,
+    "df_resid": 9,
+    "p_deviance": 0.015597743385285436,
+    "phi": 2.2667,
+    "quasi_annual_change_pct": 3.715,
+    "quasi_p_t": 0.06233407672661118,
+    "quasi_p_t_bonferroni8": 0.49867261381288946,
+    "negative_binomial": {
+      "ok": true,
+      "annual_change_pct": 3.742,
+      "ci95_pct": [
+        0.596,
+        6.987
+      ],
+      "p": 0.01938604254646285,
+      "p_bonferroni8": 0.1550883403717028,
+      "alpha": 0.0126
+    }
+  },
+  "excl_2019_2024": {
+    "n_years": 10,
+    "poisson_annual_change_pct": 3.358,
+    "poisson_p": 0.0046918009177140145,
+    "poisson_p_bonferroni8": 0.037534407341712116,
+    "deviance": 8.287,
+    "df_resid": 8,
+    "p_deviance": 0.4059288305377295,
+    "phi": 1.0359,
+    "quasi_annual_change_pct": 3.358,
+    "quasi_p_t": 0.023997138577301864,
+    "quasi_p_t_bonferroni8": 0.1919771086184149,
+    "negative_binomial": {
+      "ok": true,
+      "annual_change_pct": 3.358,
+      "ci95_pct": [
+        NaN,
+        NaN
+      ],
+      "p": NaN,
+      "p_bonferroni8": 1.0,
+      "alpha": 0.0
+    }
+  },
+  "joint_adjustment_summary": {
+    "main_quasi_bonferroni8": 0.2327,
+    "main_nb_bonferroni8": 0.0451,
+    "excl_2019_quasi_bonferroni8": 0.0447,
+    "excl_2019_nb_bonferroni8": 0.0037,
+    "excl_2024_quasi_bonferroni8": 0.4987,
+    "excl_2024_nb_bonferroni8": 0.1551,
+    "excl_both_quasi_bonferroni8": 0.192,
+    "excl_both_nb_bonferroni8": 1.0
+  },
+  "source_files": {
+    "notify_year_panel_2000_2024.csv": "28d8e86119cc53d5235968898d7eb352cf85844587f1c3c5f046522a0337d81a",
+    "hours_year_2000_2024.csv": "075530535848fdd6a80d28e9eda16905bfdf311171d07119742ab91dbc80d99a"
+  }
+}
