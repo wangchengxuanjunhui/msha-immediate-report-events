@@ -1,0 +1,73 @@
+{
+ "study": "round-016 candidate 2: MSHA immediately reportable events (IMMED_NOTIFY) 12 categories, 2000-2024",
+ "built_at": "2026-12-26",
+ "sources": {
+  "Accidents.zip": {
+   "sha256": "b02e35664715164f435b931b1ac7caf3f957e8b2642a54c39d5178966878cfe7",
+   "bytes": 52512876,
+   "raw_rows": 276489,
+   "kept_2000_2024": 265442,
+   "excluded_after_2024": {
+    "2025": 5610,
+    "2026": 5437
+   }
+  },
+  "MinesProdYearly.zip": {
+   "sha256": "6ec0aba9b0e0894072c4b95bba0f748ddffd18f61abd98fd9fd0e4a6334405b2",
+   "bytes": 7083507,
+   "rows_2000_2024": 612991
+  }
+ },
+ "windows": {
+  "full": [
+   2000,
+   2024
+  ],
+  "main": [
+   2013,
+   2024
+  ]
+ },
+ "field_mapping": {
+  "IMMED_NOTIFY_CD": "01-12 statutory immediately reportable categories",
+  "IMMED_NOTIFY": "text label of the same field (12 categories + NOT MARKED + NO VALUE FOUND)",
+  "DEGREE_INJURY_CD": "00 accident only; 01-07,10 injury record; 01+02 severe; 01 fatal; 08/09/? separate",
+  "COAL_METAL_IND": "C coal, M metal/non-metal",
+  "ANNUAL_HRS": "MinesProdYearly hours summed over all subunits and both mine types"
+ },
+ "counts": {
+  "accidents_2000_2024": 265442,
+  "marked_n": 35403,
+  "marked_share_pct": 13.34,
+  "unmarked_not_marked": 55851,
+  "unmarked_no_value_found": 174188,
+  "marked_coal_n": 25464,
+  "marked_metal_n": 9939,
+  "marked_main_2013_2024": 8377,
+  "hours_total_2000_2024": 12245091081,
+  "hours_coal_2000_2024": 3840255554,
+  "hours_metal_2000_2024": 8404835527
+ },
+ "derived_files": {
+  "msha_immed_notify_events_2000_2024.csv": 35403,
+  "notify_year_panel_2000_2024.csv": 300,
+  "hours_year_2000_2024.csv": 25,
+  "notify_category_table_2013_2024.csv": 13,
+  "notify_category_table_2000_2024.csv": 13,
+  "notify_annual_totals_2000_2024.csv": 25,
+  "notify_coal_metal_table.csv": 27,
+  "notify_breakpoint_series.csv": 25
+ },
+ "closure_checks": {
+  "events_rows_equals_marked": true,
+  "year_panel_sum_equals_marked": true,
+  "main_table_sum_equals_main_marked": true,
+  "full_table_sum_equals_marked": true,
+  "annual_totals_sum_equals_accidents": true,
+  "hours_sum_closure": true,
+  "coal_metal_total_closure": true,
+  "breakpoint_sum_equals_marked": true,
+  "breakpoint_cat_sum_closure": true,
+  "breakpoint_coal_closure": true
+ }
+}
