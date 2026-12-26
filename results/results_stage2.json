@@ -1,0 +1,3180 @@
+{
+ "study": "round-016 candidate 2: MSHA immediately reportable events (IMMED_NOTIFY 12 categories), 2000-2024",
+ "definitions": {
+  "marked_event": "IMMED_NOTIFY in 12 statutory categories (IMMED_NOTIFY_CD 01-12)",
+  "no_injury": "DEGREE_INJURY_CD 00 (accident only)",
+  "injury_record": "DEGREE_INJURY_CD in 01-07,10",
+  "severe": "DEGREE_INJURY_CD in 01,02",
+  "fatal": "DEGREE_INJURY_CD 01",
+  "primary_window": "2013-2024",
+  "background_window": "2000-2024",
+  "rate": "events per 200,000 employee-hours, MinesProdYearly all subunits all mine types",
+  "trend": "Poisson GLM annual log change; rate trend with log(hours) offset; OLS log-linear sensitivity"
+ },
+ "sample_flow": {
+  "accidents_2000_2024": 265442,
+  "marked_2000_2024": 35403,
+  "marked_share_2000_2024_pct": 13.34,
+  "unmarked_2000_2024": 230039,
+  "main_marked_2013_2024": 8377,
+  "main_marked_annual_avg": 698.1,
+  "main_coal_n": 5001,
+  "main_coal_pct": 59.7,
+  "main_metal_n": 3376,
+  "main_metal_pct": 40.3,
+  "main_no_injury_n": 5877,
+  "main_no_injury_pct": 70.16,
+  "main_no_injury_ci": [
+   69.17,
+   71.13
+  ],
+  "main_injury_n": 2389,
+  "main_injury_pct": 28.52,
+  "main_severe_n": 473,
+  "main_severe_pct": 5.65,
+  "main_fatal_n": 385,
+  "main_fatal_pct": 4.6,
+  "main_deg_08": 86,
+  "main_deg_09": 25,
+  "main_deg_question": 0,
+  "full_deg_08": 142,
+  "full_deg_09": 68,
+  "full_deg_question": 5,
+  "main_hours": 5451046635,
+  "main_coal_hours": 1461590616,
+  "main_metal_hours": 3989456019,
+  "full_hours": 12245091081,
+  "main_rate_2013": 0.376,
+  "main_rate_2024": 0.262,
+  "main_count_2013": 949,
+  "main_count_2024": 594,
+  "main_change_2013_2024_pct": -37.4
+ },
+ "main_category_table": [
+  {
+   "category": "ROOF FALL",
+   "n": 2648,
+   "share_pct": 31.61,
+   "share_ci95_low": 30.62,
+   "share_ci95_high": 32.61,
+   "no_injury_n": 2625,
+   "no_injury_pct": 99.13,
+   "no_injury_ci95_low": 98.7,
+   "no_injury_ci95_high": 99.42,
+   "injury_n": 23,
+   "injury_pct": 0.87,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 2460,
+   "coal_pct": 92.9,
+   "metal_n": 188,
+   "metal_pct": 7.1,
+   "y2013": 330,
+   "y2024": 186,
+   "change_2013_2024_pct": -43.6
+  },
+  {
+   "category": "SERIOUS INJURY",
+   "n": 1816,
+   "share_pct": 21.68,
+   "share_ci95_low": 20.81,
+   "share_ci95_high": 22.57,
+   "no_injury_n": 0,
+   "no_injury_pct": 0.0,
+   "no_injury_ci95_low": 0.0,
+   "no_injury_ci95_high": 0.21,
+   "injury_n": 1725,
+   "injury_pct": 94.99,
+   "severe_01_02": 85,
+   "severe_pct": 4.68,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 666,
+   "coal_pct": 36.67,
+   "metal_n": 1150,
+   "metal_pct": 63.33,
+   "y2013": 245,
+   "y2024": 123,
+   "change_2013_2024_pct": -49.8
+  },
+  {
+   "category": "HOISTING",
+   "n": 1678,
+   "share_pct": 20.03,
+   "share_ci95_low": 19.19,
+   "share_ci95_high": 20.9,
+   "no_injury_n": 1628,
+   "no_injury_pct": 97.02,
+   "no_injury_ci95_low": 96.09,
+   "no_injury_ci95_high": 97.73,
+   "injury_n": 50,
+   "injury_pct": 2.98,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 892,
+   "coal_pct": 53.16,
+   "metal_n": 786,
+   "metal_pct": 46.84,
+   "y2013": 149,
+   "y2024": 107,
+   "change_2013_2024_pct": -28.2
+  },
+  {
+   "category": "MINE FIRE",
+   "n": 839,
+   "share_pct": 10.02,
+   "share_ci95_low": 9.39,
+   "share_ci95_high": 10.68,
+   "no_injury_n": 822,
+   "no_injury_pct": 97.97,
+   "no_injury_ci95_low": 96.78,
+   "no_injury_ci95_high": 98.73,
+   "injury_n": 17,
+   "injury_pct": 2.03,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 419,
+   "coal_pct": 49.94,
+   "metal_n": 420,
+   "metal_pct": 50.06,
+   "y2013": 61,
+   "y2024": 84,
+   "change_2013_2024_pct": 37.7
+  },
+  {
+   "category": "DEATH",
+   "n": 385,
+   "share_pct": 4.6,
+   "share_ci95_low": 4.17,
+   "share_ci95_high": 5.07,
+   "no_injury_n": 0,
+   "no_injury_pct": 0.0,
+   "no_injury_ci95_low": 0.0,
+   "no_injury_ci95_high": 0.99,
+   "injury_n": 385,
+   "injury_pct": 100.0,
+   "severe_01_02": 385,
+   "severe_pct": 100.0,
+   "fatal_01": 385,
+   "fatal_pct": 100.0,
+   "coal_n": 140,
+   "coal_pct": 36.36,
+   "metal_n": 245,
+   "metal_pct": 63.64,
+   "y2013": 41,
+   "y2024": 28,
+   "change_2013_2024_pct": -31.7
+  },
+  {
+   "category": "GAS OF DUST IGNITION",
+   "n": 222,
+   "share_pct": 2.65,
+   "share_ci95_low": 2.33,
+   "share_ci95_high": 3.02,
+   "no_injury_n": 192,
+   "no_injury_pct": 86.49,
+   "no_injury_ci95_low": 81.36,
+   "no_injury_ci95_high": 90.37,
+   "injury_n": 30,
+   "injury_pct": 13.51,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 120,
+   "coal_pct": 54.05,
+   "metal_n": 102,
+   "metal_pct": 45.95,
+   "y2013": 39,
+   "y2024": 15,
+   "change_2013_2024_pct": -61.5
+  },
+  {
+   "category": "ENTRAPMENT",
+   "n": 454,
+   "share_pct": 5.42,
+   "share_ci95_low": 4.95,
+   "share_ci95_high": 5.93,
+   "no_injury_n": 416,
+   "no_injury_pct": 91.63,
+   "no_injury_ci95_low": 88.72,
+   "no_injury_ci95_high": 93.84,
+   "injury_n": 37,
+   "injury_pct": 8.15,
+   "severe_01_02": 2,
+   "severe_pct": 0.44,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 157,
+   "coal_pct": 34.58,
+   "metal_n": 297,
+   "metal_pct": 65.42,
+   "y2013": 45,
+   "y2024": 32,
+   "change_2013_2024_pct": -28.9
+  },
+  {
+   "category": "INNUMDATION",
+   "n": 137,
+   "share_pct": 1.64,
+   "share_ci95_low": 1.39,
+   "share_ci95_high": 1.93,
+   "no_injury_n": 116,
+   "no_injury_pct": 84.67,
+   "no_injury_ci95_low": 77.7,
+   "no_injury_ci95_high": 89.75,
+   "injury_n": 21,
+   "injury_pct": 15.33,
+   "severe_01_02": 1,
+   "severe_pct": 0.73,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 85,
+   "coal_pct": 62.04,
+   "metal_n": 52,
+   "metal_pct": 37.96,
+   "y2013": 14,
+   "y2024": 10,
+   "change_2013_2024_pct": -28.6
+  },
+  {
+   "category": "OFFSITE INJURY",
+   "n": 98,
+   "share_pct": 1.17,
+   "share_ci95_low": 0.96,
+   "share_ci95_high": 1.42,
+   "no_injury_n": 0,
+   "no_injury_pct": 0.0,
+   "no_injury_ci95_low": 0.0,
+   "no_injury_ci95_high": 3.77,
+   "injury_n": 81,
+   "injury_pct": 82.65,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 32,
+   "coal_pct": 32.65,
+   "metal_n": 66,
+   "metal_pct": 67.35,
+   "y2013": 7,
+   "y2024": 7,
+   "change_2013_2024_pct": 0.0
+  },
+  {
+   "category": "OUTBURST",
+   "n": 41,
+   "share_pct": 0.49,
+   "share_ci95_low": 0.36,
+   "share_ci95_high": 0.66,
+   "no_injury_n": 32,
+   "no_injury_pct": 78.05,
+   "no_injury_ci95_low": 63.29,
+   "no_injury_ci95_high": 88.0,
+   "injury_n": 9,
+   "injury_pct": 21.95,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 19,
+   "coal_pct": 46.34,
+   "metal_n": 22,
+   "metal_pct": 53.66,
+   "y2013": 7,
+   "y2024": 2,
+   "change_2013_2024_pct": -71.4
+  },
+  {
+   "category": "EXPLOSIVES",
+   "n": 39,
+   "share_pct": 0.47,
+   "share_ci95_low": 0.34,
+   "share_ci95_high": 0.64,
+   "no_injury_n": 26,
+   "no_injury_pct": 66.67,
+   "no_injury_ci95_low": 50.98,
+   "no_injury_ci95_high": 79.37,
+   "injury_n": 11,
+   "injury_pct": 28.21,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 5,
+   "coal_pct": 12.82,
+   "metal_n": 34,
+   "metal_pct": 87.18,
+   "y2013": 9,
+   "y2024": 0,
+   "change_2013_2024_pct": -100.0
+  },
+  {
+   "category": "IMPOUNDING DAM",
+   "n": 20,
+   "share_pct": 0.24,
+   "share_ci95_low": 0.15,
+   "share_ci95_high": 0.37,
+   "no_injury_n": 20,
+   "no_injury_pct": 100.0,
+   "no_injury_ci95_low": 83.89,
+   "no_injury_ci95_high": 100.0,
+   "injury_n": 0,
+   "injury_pct": 0.0,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 6,
+   "coal_pct": 30.0,
+   "metal_n": 14,
+   "metal_pct": 70.0,
+   "y2013": 2,
+   "y2024": 0,
+   "change_2013_2024_pct": -100.0
+  },
+  {
+   "category": "TOTAL",
+   "n": 8377,
+   "share_pct": 100.0,
+   "share_ci95_low": null,
+   "share_ci95_high": null,
+   "no_injury_n": 5877,
+   "no_injury_pct": 70.16,
+   "no_injury_ci95_low": 69.17,
+   "no_injury_ci95_high": 71.13,
+   "injury_n": 2389,
+   "injury_pct": 28.52,
+   "severe_01_02": 473,
+   "severe_pct": 5.65,
+   "fatal_01": 385,
+   "fatal_pct": 4.6,
+   "coal_n": 5001,
+   "coal_pct": 59.7,
+   "metal_n": 3376,
+   "metal_pct": 40.3,
+   "y2013": 949,
+   "y2024": 594,
+   "change_2013_2024_pct": -37.4
+  }
+ ],
+ "full_category_table": [
+  {
+   "category": "ROOF FALL",
+   "n": 17037,
+   "share_pct": 48.12,
+   "share_ci95_low": 47.6,
+   "share_ci95_high": 48.64,
+   "no_injury_n": 16777,
+   "no_injury_pct": 98.47,
+   "no_injury_ci95_low": 98.28,
+   "no_injury_ci95_high": 98.65,
+   "injury_n": 257,
+   "injury_pct": 1.51,
+   "severe_01_02": 1,
+   "severe_pct": 0.01,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 16563,
+   "coal_pct": 97.22,
+   "metal_n": 474,
+   "metal_pct": 2.78,
+   "y2000": 1379,
+   "y2024": 186,
+   "change_2000_2024_pct": -86.5
+  },
+  {
+   "category": "SERIOUS INJURY",
+   "n": 8384,
+   "share_pct": 23.68,
+   "share_ci95_low": 23.24,
+   "share_ci95_high": 24.13,
+   "no_injury_n": 5,
+   "no_injury_pct": 0.06,
+   "no_injury_ci95_low": 0.03,
+   "no_injury_ci95_high": 0.14,
+   "injury_n": 8202,
+   "injury_pct": 97.83,
+   "severe_01_02": 293,
+   "severe_pct": 3.49,
+   "fatal_01": 1,
+   "fatal_pct": 0.01,
+   "coal_n": 3452,
+   "coal_pct": 41.17,
+   "metal_n": 4932,
+   "metal_pct": 58.83,
+   "y2000": 915,
+   "y2024": 123,
+   "change_2000_2024_pct": -86.6
+  },
+  {
+   "category": "HOISTING",
+   "n": 4267,
+   "share_pct": 12.05,
+   "share_ci95_low": 11.72,
+   "share_ci95_high": 12.4,
+   "no_injury_n": 4090,
+   "no_injury_pct": 95.85,
+   "no_injury_ci95_low": 95.21,
+   "no_injury_ci95_high": 96.41,
+   "injury_n": 177,
+   "injury_pct": 4.15,
+   "severe_01_02": 3,
+   "severe_pct": 0.07,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 2421,
+   "coal_pct": 56.74,
+   "metal_n": 1846,
+   "metal_pct": 43.26,
+   "y2000": 168,
+   "y2024": 107,
+   "change_2000_2024_pct": -36.3
+  },
+  {
+   "category": "MINE FIRE",
+   "n": 1632,
+   "share_pct": 4.61,
+   "share_ci95_low": 4.4,
+   "share_ci95_high": 4.83,
+   "no_injury_n": 1576,
+   "no_injury_pct": 96.57,
+   "no_injury_ci95_low": 95.57,
+   "no_injury_ci95_high": 97.35,
+   "injury_n": 53,
+   "injury_pct": 3.25,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 811,
+   "coal_pct": 49.69,
+   "metal_n": 821,
+   "metal_pct": 50.31,
+   "y2000": 49,
+   "y2024": 84,
+   "change_2000_2024_pct": 71.4
+  },
+  {
+   "category": "DEATH",
+   "n": 1155,
+   "share_pct": 3.26,
+   "share_ci95_low": 3.08,
+   "share_ci95_high": 3.45,
+   "no_injury_n": 0,
+   "no_injury_pct": 0.0,
+   "no_injury_ci95_low": 0.0,
+   "no_injury_ci95_high": 0.33,
+   "injury_n": 1151,
+   "injury_pct": 99.65,
+   "severe_01_02": 1150,
+   "severe_pct": 99.57,
+   "fatal_01": 1150,
+   "fatal_pct": 99.57,
+   "coal_n": 546,
+   "coal_pct": 47.27,
+   "metal_n": 609,
+   "metal_pct": 52.73,
+   "y2000": 86,
+   "y2024": 28,
+   "change_2000_2024_pct": -67.4
+  },
+  {
+   "category": "GAS OF DUST IGNITION",
+   "n": 1018,
+   "share_pct": 2.88,
+   "share_ci95_low": 2.71,
+   "share_ci95_high": 3.05,
+   "no_injury_n": 922,
+   "no_injury_pct": 90.57,
+   "no_injury_ci95_low": 88.62,
+   "no_injury_ci95_high": 92.22,
+   "injury_n": 95,
+   "injury_pct": 9.33,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 726,
+   "coal_pct": 71.32,
+   "metal_n": 292,
+   "metal_pct": 28.68,
+   "y2000": 67,
+   "y2024": 15,
+   "change_2000_2024_pct": -77.6
+  },
+  {
+   "category": "ENTRAPMENT",
+   "n": 788,
+   "share_pct": 2.23,
+   "share_ci95_low": 2.08,
+   "share_ci95_high": 2.38,
+   "no_injury_n": 676,
+   "no_injury_pct": 85.79,
+   "no_injury_ci95_low": 83.17,
+   "no_injury_ci95_high": 88.05,
+   "injury_n": 110,
+   "injury_pct": 13.96,
+   "severe_01_02": 3,
+   "severe_pct": 0.38,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 354,
+   "coal_pct": 44.92,
+   "metal_n": 434,
+   "metal_pct": 55.08,
+   "y2000": 20,
+   "y2024": 32,
+   "change_2000_2024_pct": 60.0
+  },
+  {
+   "category": "INNUMDATION",
+   "n": 427,
+   "share_pct": 1.21,
+   "share_ci95_low": 1.1,
+   "share_ci95_high": 1.33,
+   "no_injury_n": 379,
+   "no_injury_pct": 88.76,
+   "no_injury_ci95_low": 85.41,
+   "no_injury_ci95_high": 91.42,
+   "injury_n": 48,
+   "injury_pct": 11.24,
+   "severe_01_02": 1,
+   "severe_pct": 0.23,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 306,
+   "coal_pct": 71.66,
+   "metal_n": 121,
+   "metal_pct": 28.34,
+   "y2000": 22,
+   "y2024": 10,
+   "change_2000_2024_pct": -54.5
+  },
+  {
+   "category": "OFFSITE INJURY",
+   "n": 330,
+   "share_pct": 0.93,
+   "share_ci95_low": 0.84,
+   "share_ci95_high": 1.04,
+   "no_injury_n": 1,
+   "no_injury_pct": 0.3,
+   "no_injury_ci95_low": 0.05,
+   "no_injury_ci95_high": 1.7,
+   "injury_n": 306,
+   "injury_pct": 92.73,
+   "severe_01_02": 2,
+   "severe_pct": 0.61,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 114,
+   "coal_pct": 34.55,
+   "metal_n": 216,
+   "metal_pct": 65.45,
+   "y2000": 54,
+   "y2024": 7,
+   "change_2000_2024_pct": -87.0
+  },
+  {
+   "category": "OUTBURST",
+   "n": 196,
+   "share_pct": 0.55,
+   "share_ci95_low": 0.48,
+   "share_ci95_high": 0.64,
+   "no_injury_n": 152,
+   "no_injury_pct": 77.55,
+   "no_injury_ci95_low": 71.21,
+   "no_injury_ci95_high": 82.83,
+   "injury_n": 44,
+   "injury_pct": 22.45,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 119,
+   "coal_pct": 60.71,
+   "metal_n": 77,
+   "metal_pct": 39.29,
+   "y2000": 11,
+   "y2024": 2,
+   "change_2000_2024_pct": -81.8
+  },
+  {
+   "category": "EXPLOSIVES",
+   "n": 111,
+   "share_pct": 0.31,
+   "share_ci95_low": 0.26,
+   "share_ci95_high": 0.38,
+   "no_injury_n": 72,
+   "no_injury_pct": 64.86,
+   "no_injury_ci95_low": 55.62,
+   "no_injury_ci95_high": 73.11,
+   "injury_n": 37,
+   "injury_pct": 33.33,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 35,
+   "coal_pct": 31.53,
+   "metal_n": 76,
+   "metal_pct": 68.47,
+   "y2000": 12,
+   "y2024": 0,
+   "change_2000_2024_pct": -100.0
+  },
+  {
+   "category": "IMPOUNDING DAM",
+   "n": 58,
+   "share_pct": 0.16,
+   "share_ci95_low": 0.13,
+   "share_ci95_high": 0.21,
+   "no_injury_n": 54,
+   "no_injury_pct": 93.1,
+   "no_injury_ci95_low": 83.57,
+   "no_injury_ci95_high": 97.29,
+   "injury_n": 4,
+   "injury_pct": 6.9,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "coal_n": 17,
+   "coal_pct": 29.31,
+   "metal_n": 41,
+   "metal_pct": 70.69,
+   "y2000": 5,
+   "y2024": 0,
+   "change_2000_2024_pct": -100.0
+  },
+  {
+   "category": "TOTAL",
+   "n": 35403,
+   "share_pct": 100.0,
+   "share_ci95_low": null,
+   "share_ci95_high": null,
+   "no_injury_n": 24704,
+   "no_injury_pct": 69.78,
+   "no_injury_ci95_low": 69.3,
+   "no_injury_ci95_high": 70.26,
+   "injury_n": 10484,
+   "injury_pct": 29.61,
+   "severe_01_02": 1453,
+   "severe_pct": 4.1,
+   "fatal_01": 1151,
+   "fatal_pct": 3.25,
+   "coal_n": 25464,
+   "coal_pct": 71.93,
+   "metal_n": 9939,
+   "metal_pct": 28.07,
+   "y2000": 2788,
+   "y2024": 594,
+   "change_2000_2024_pct": -78.7
+  }
+ ],
+ "category_trends_main": {
+  "n_ge_100": [
+   "ROOF FALL",
+   "SERIOUS INJURY",
+   "HOISTING",
+   "MINE FIRE",
+   "DEATH",
+   "GAS OF DUST IGNITION",
+   "ENTRAPMENT",
+   "INNUMDATION"
+  ],
+  "n_lt_100": [
+   "OFFSITE INJURY",
+   "OUTBURST",
+   "EXPLOSIVES",
+   "IMPOUNDING DAM"
+  ],
+  "poisson_count": {
+   "ROOF FALL": {
+    "annual_change_pct": -6.598,
+    "ci95_pct": [
+     -7.64,
+     -5.544
+    ],
+    "p": 8.883065781067462e-33,
+    "n_years": 12,
+    "deviance": 57.681,
+    "df_resid": 10
+   },
+   "SERIOUS INJURY": {
+    "annual_change_pct": -5.376,
+    "ci95_pct": [
+     -6.642,
+     -4.092
+    ],
+    "p": 9.02993512314009e-16,
+    "n_years": 12,
+    "deviance": 39.584,
+    "df_resid": 10
+   },
+   "HOISTING": {
+    "annual_change_pct": -4.568,
+    "ci95_pct": [
+     -5.892,
+     -3.225
+    ],
+    "p": 5.4008812973998045e-11,
+    "n_years": 12,
+    "deviance": 36.403,
+    "df_resid": 10
+   },
+   "MINE FIRE": {
+    "annual_change_pct": 2.613,
+    "ci95_pct": [
+     0.617,
+     4.649
+    ],
+    "p": 0.010076894931014251,
+    "n_years": 12,
+    "deviance": 24.846,
+    "df_resid": 10
+   },
+   "DEATH": {
+    "annual_change_pct": -0.944,
+    "ci95_pct": [
+     -3.77,
+     1.965
+    ],
+    "p": 0.5207778855497062,
+    "n_years": 12,
+    "deviance": 12.42,
+    "df_resid": 10
+   },
+   "GAS OF DUST IGNITION": {
+    "annual_change_pct": -8.33,
+    "ci95_pct": [
+     -11.85,
+     -4.67
+    ],
+    "p": 1.3336749773201554e-05,
+    "n_years": 12,
+    "deviance": 19.727,
+    "df_resid": 10
+   },
+   "ENTRAPMENT": {
+    "annual_change_pct": -5.773,
+    "ci95_pct": [
+     -8.282,
+     -3.196
+    ],
+    "p": 1.5703152713439213e-05,
+    "n_years": 12,
+    "deviance": 14.803,
+    "df_resid": 10
+   },
+   "INNUMDATION": {
+    "annual_change_pct": -1.188,
+    "ci95_pct": [
+     -5.869,
+     3.726
+    ],
+    "p": 0.6294312954506922,
+    "n_years": 12,
+    "deviance": 10.051,
+    "df_resid": 10
+   }
+  },
+  "poisson_rate": {
+   "ROOF FALL": {
+    "annual_change_pct": -5.398,
+    "ci95_pct": [
+     -6.439,
+     -4.345
+    ],
+    "p": 8.340500581242255e-23,
+    "n_years": 12,
+    "deviance": 35.134,
+    "df_resid": 10
+   },
+   "SERIOUS INJURY": {
+    "annual_change_pct": -4.194,
+    "ci95_pct": [
+     -5.458,
+     -2.913
+    ],
+    "p": 2.579583387009074e-10,
+    "n_years": 12,
+    "deviance": 27.786,
+    "df_resid": 10
+   },
+   "HOISTING": {
+    "annual_change_pct": -3.399,
+    "ci95_pct": [
+     -4.721,
+     -2.059
+    ],
+    "p": 8.637708679364257e-07,
+    "n_years": 12,
+    "deviance": 31.54,
+    "df_resid": 10
+   },
+   "MINE FIRE": {
+    "annual_change_pct": 3.659,
+    "ci95_pct": [
+     1.671,
+     5.686
+    ],
+    "p": 0.0002762764769391459,
+    "n_years": 12,
+    "deviance": 20.409,
+    "df_resid": 10
+   },
+   "DEATH": {
+    "annual_change_pct": 0.165,
+    "ci95_pct": [
+     -2.653,
+     3.065
+    ],
+    "p": 0.9097405779041866,
+    "n_years": 12,
+    "deviance": 10.675,
+    "df_resid": 10
+   },
+   "GAS OF DUST IGNITION": {
+    "annual_change_pct": -7.105,
+    "ci95_pct": [
+     -10.623,
+     -3.448
+    ],
+    "p": 0.00018301881129475912,
+    "n_years": 12,
+    "deviance": 16.973,
+    "df_resid": 10
+   },
+   "ENTRAPMENT": {
+    "annual_change_pct": -4.586,
+    "ci95_pct": [
+     -7.091,
+     -2.012
+    ],
+    "p": 0.000545904594893993,
+    "n_years": 12,
+    "deviance": 14.084,
+    "df_resid": 10
+   },
+   "INNUMDATION": {
+    "annual_change_pct": -0.074,
+    "ci95_pct": [
+     -4.743,
+     4.823
+    ],
+    "p": 0.9756469633655696,
+    "n_years": 12,
+    "deviance": 9.588,
+    "df_resid": 10
+   }
+  },
+  "ols_rate": {
+   "ROOF FALL": {
+    "slope": -0.05087,
+    "annual_change_pct": -4.96,
+    "ci95_pct": [
+     -7.13,
+     -2.739
+    ],
+    "p": 0.0006160742806562681,
+    "r2": 0.7066,
+    "n_years": 12
+   },
+   "SERIOUS INJURY": {
+    "slope": -0.038147,
+    "annual_change_pct": -3.743,
+    "ci95_pct": [
+     -6.193,
+     -1.229
+    ],
+    "p": 0.008054026847372723,
+    "r2": 0.5209,
+    "n_years": 12
+   },
+   "HOISTING": {
+    "slope": -0.034,
+    "annual_change_pct": -3.343,
+    "ci95_pct": [
+     -5.902,
+     -0.714
+    ],
+    "p": 0.01804788559211636,
+    "r2": 0.4436,
+    "n_years": 12
+   },
+   "MINE FIRE": {
+    "slope": 0.037164,
+    "annual_change_pct": 3.786,
+    "ci95_pct": [
+     0.626,
+     7.045
+    ],
+    "p": 0.023168507014253797,
+    "r2": 0.4177,
+    "n_years": 12
+   },
+   "DEATH": {
+    "slope": 0.003099,
+    "annual_change_pct": 0.31,
+    "ci95_pct": [
+     -2.979,
+     3.711
+    ],
+    "p": 0.840075574858788,
+    "r2": 0.0043,
+    "n_years": 12
+   },
+   "GAS OF DUST IGNITION": {
+    "slope": -0.064905,
+    "annual_change_pct": -6.284,
+    "ci95_pct": [
+     -11.857,
+     -0.359
+    ],
+    "p": 0.040022503720861254,
+    "r2": 0.3575,
+    "n_years": 12
+   },
+   "ENTRAPMENT": {
+    "slope": -0.045454,
+    "annual_change_pct": -4.444,
+    "ci95_pct": [
+     -7.684,
+     -1.089
+    ],
+    "p": 0.014895924311684555,
+    "r2": 0.4629,
+    "n_years": 12
+   },
+   "INNUMDATION": {
+    "slope": -0.007653,
+    "annual_change_pct": -0.762,
+    "ci95_pct": [
+     -5.936,
+     4.696
+    ],
+    "p": 0.7567046333437931,
+    "r2": 0.01,
+    "n_years": 12
+   }
+  },
+  "poisson_count_full_period": {
+   "ROOF FALL": {
+    "annual_change_pct": -9.689,
+    "ci95_pct": [
+     -9.907,
+     -9.47
+    ],
+    "p": 0.0,
+    "n_years": 25,
+    "deviance": 1189.076,
+    "df_resid": 23
+   },
+   "SERIOUS INJURY": {
+    "annual_change_pct": -9.024,
+    "ci95_pct": [
+     -9.331,
+     -8.717
+    ],
+    "p": 0.0,
+    "n_years": 25,
+    "deviance": 312.555,
+    "df_resid": 23
+   },
+   "HOISTING": {
+    "annual_change_pct": -2.173,
+    "ci95_pct": [
+     -2.583,
+     -1.762
+    ],
+    "p": 9.368364873037173e-25,
+    "n_years": 25,
+    "deviance": 154.639,
+    "df_resid": 23
+   },
+   "MINE FIRE": {
+    "annual_change_pct": 1.623,
+    "ci95_pct": [
+     0.939,
+     2.312
+    ],
+    "p": 2.975796261989525e-06,
+    "n_years": 25,
+    "deviance": 65.231,
+    "df_resid": 23
+   },
+   "DEATH": {
+    "annual_change_pct": -4.466,
+    "ci95_pct": [
+     -5.252,
+     -3.674
+    ],
+    "p": 2.1446345762848494e-27,
+    "n_years": 25,
+    "deviance": 48.315,
+    "df_resid": 23
+   },
+   "GAS OF DUST IGNITION": {
+    "annual_change_pct": -8.093,
+    "ci95_pct": [
+     -8.958,
+     -7.219
+    ],
+    "p": 1.810537895226355e-68,
+    "n_years": 25,
+    "deviance": 62.81,
+    "df_resid": 23
+   },
+   "ENTRAPMENT": {
+    "annual_change_pct": 2.54,
+    "ci95_pct": [
+     1.542,
+     3.547
+    ],
+    "p": 4.971831508581521e-07,
+    "n_years": 25,
+    "deviance": 98.035,
+    "df_resid": 23
+   },
+   "INNUMDATION": {
+    "annual_change_pct": -3.913,
+    "ci95_pct": [
+     -5.2,
+     -2.609
+    ],
+    "p": 6.470362859768943e-09,
+    "n_years": 25,
+    "deviance": 31.933,
+    "df_resid": 23
+   },
+   "OFFSITE INJURY": {
+    "annual_change_pct": -6.957,
+    "ci95_pct": [
+     -8.449,
+     -5.44
+    ],
+    "p": 2.342836119291171e-18,
+    "n_years": 25,
+    "deviance": 74.677,
+    "df_resid": 23
+   },
+   "OUTBURST": {
+    "annual_change_pct": -6.735,
+    "ci95_pct": [
+     -8.662,
+     -4.767
+    ],
+    "p": 5.974984564883136e-11,
+    "n_years": 25,
+    "deviance": 60.2,
+    "df_resid": 23
+   },
+   "EXPLOSIVES": {
+    "annual_change_pct": -5.462,
+    "ci95_pct": [
+     -7.986,
+     -2.868
+    ],
+    "p": 4.757426494825206e-05,
+    "n_years": 25,
+    "deviance": 39.494,
+    "df_resid": 23
+   }
+  }
+ },
+ "totals_main": {
+  "poisson_count": {
+   "annual_change_pct": -4.733,
+   "ci95_pct": [
+    -5.327,
+    -4.135
+   ],
+   "p": 4.2010719103623675e-52,
+   "n_years": 12,
+   "deviance": 104.679,
+   "df_resid": 10
+  },
+  "poisson_rate": {
+   "annual_change_pct": -3.561,
+   "ci95_pct": [
+    -4.154,
+    -2.965
+   ],
+   "p": 1.0335994796660508e-30,
+   "n_years": 12,
+   "deviance": 50.727,
+   "df_resid": 10
+  },
+  "ols_count": {
+   "slope": -0.044498,
+   "annual_change_pct": -4.352,
+   "ci95_pct": [
+    -6.467,
+    -2.189
+   ],
+   "p": 0.0012660868022803574,
+   "r2": 0.6629,
+   "n_years": 12
+  },
+  "ols_rate": {
+   "slope": -0.033586,
+   "annual_change_pct": -3.303,
+   "ci95_pct": [
+    -4.771,
+    -1.812
+   ],
+   "p": 0.0006299204031542216,
+   "r2": 0.7053,
+   "n_years": 12
+  },
+  "injury_record_poisson_count": {
+   "annual_change_pct": -5.25,
+   "ci95_pct": [
+    -6.355,
+    -4.131
+   ],
+   "p": 2.1811067061264304e-19,
+   "n_years": 12,
+   "deviance": 51.117,
+   "df_resid": 10
+  },
+  "injury_record_poisson_rate": {
+   "annual_change_pct": -4.07,
+   "ci95_pct": [
+    -5.174,
+    -2.953
+   ],
+   "p": 1.9747266456714997e-12,
+   "n_years": 12,
+   "deviance": 32.952,
+   "df_resid": 10
+  },
+  "severe_poisson_count": {
+   "annual_change_pct": -1.279,
+   "ci95_pct": [
+    -3.824,
+    1.334
+   ],
+   "p": 0.3343045639428217,
+   "n_years": 12,
+   "deviance": 10.447,
+   "df_resid": 10
+  },
+  "fatal_poisson_count": {
+   "annual_change_pct": -0.944,
+   "ci95_pct": [
+    -3.77,
+    1.965
+   ],
+   "p": 0.5207778855497062,
+   "n_years": 12,
+   "deviance": 12.42,
+   "df_resid": 10
+  },
+  "rate_2013": 0.376,
+  "rate_2024": 0.262,
+  "rate_change_pct": -30.3,
+  "count_2013": 949,
+  "count_2024": 594,
+  "count_change_pct": -37.4,
+  "injury_2013": 321,
+  "injury_2024": 164,
+  "injury_change_pct": -48.9,
+  "severe_2013": 48,
+  "severe_2024": 35,
+  "fatal_2013": 41,
+  "fatal_2024": 28
+ },
+ "no_injury_structure": {
+  "overall_main": {
+   "no_injury_n": 5877,
+   "n": 8377,
+   "pct": 70.16,
+   "ci95": [
+    69.17,
+    71.13
+   ]
+  },
+  "overall_full": {
+   "no_injury_n": 24704,
+   "n": 35403,
+   "pct": 69.78,
+   "ci95": [
+    69.3,
+    70.26
+   ]
+  },
+  "category_no_injury_chi2": {
+   "chi2": 7506.763,
+   "df": 11,
+   "p": 0.0,
+   "cramer_v": 0.9466,
+   "n": 8377,
+   "min_expected": 5.969
+  },
+  "category_no_injury_table": [
+   {
+    "category": "ROOF FALL",
+    "n": 2648,
+    "no_injury_n": 2625,
+    "no_injury_pct": 99.13,
+    "ci95": [
+     98.7,
+     99.42
+    ],
+    "injury_n": 23,
+    "injury_pct": 0.87
+   },
+   {
+    "category": "SERIOUS INJURY",
+    "n": 1816,
+    "no_injury_n": 0,
+    "no_injury_pct": 0.0,
+    "ci95": [
+     0.0,
+     0.21
+    ],
+    "injury_n": 1725,
+    "injury_pct": 94.99
+   },
+   {
+    "category": "HOISTING",
+    "n": 1678,
+    "no_injury_n": 1628,
+    "no_injury_pct": 97.02,
+    "ci95": [
+     96.09,
+     97.73
+    ],
+    "injury_n": 50,
+    "injury_pct": 2.98
+   },
+   {
+    "category": "MINE FIRE",
+    "n": 839,
+    "no_injury_n": 822,
+    "no_injury_pct": 97.97,
+    "ci95": [
+     96.78,
+     98.73
+    ],
+    "injury_n": 17,
+    "injury_pct": 2.03
+   },
+   {
+    "category": "DEATH",
+    "n": 385,
+    "no_injury_n": 0,
+    "no_injury_pct": 0.0,
+    "ci95": [
+     0.0,
+     0.99
+    ],
+    "injury_n": 385,
+    "injury_pct": 100.0
+   },
+   {
+    "category": "GAS OF DUST IGNITION",
+    "n": 222,
+    "no_injury_n": 192,
+    "no_injury_pct": 86.49,
+    "ci95": [
+     81.36,
+     90.37
+    ],
+    "injury_n": 30,
+    "injury_pct": 13.51
+   },
+   {
+    "category": "ENTRAPMENT",
+    "n": 454,
+    "no_injury_n": 416,
+    "no_injury_pct": 91.63,
+    "ci95": [
+     88.72,
+     93.84
+    ],
+    "injury_n": 37,
+    "injury_pct": 8.15
+   },
+   {
+    "category": "INNUMDATION",
+    "n": 137,
+    "no_injury_n": 116,
+    "no_injury_pct": 84.67,
+    "ci95": [
+     77.7,
+     89.75
+    ],
+    "injury_n": 21,
+    "injury_pct": 15.33
+   },
+   {
+    "category": "OFFSITE INJURY",
+    "n": 98,
+    "no_injury_n": 0,
+    "no_injury_pct": 0.0,
+    "ci95": [
+     0.0,
+     3.77
+    ],
+    "injury_n": 81,
+    "injury_pct": 82.65
+   },
+   {
+    "category": "OUTBURST",
+    "n": 41,
+    "no_injury_n": 32,
+    "no_injury_pct": 78.05,
+    "ci95": [
+     63.29,
+     88.0
+    ],
+    "injury_n": 9,
+    "injury_pct": 21.95
+   },
+   {
+    "category": "EXPLOSIVES",
+    "n": 39,
+    "no_injury_n": 26,
+    "no_injury_pct": 66.67,
+    "ci95": [
+     50.98,
+     79.37
+    ],
+    "injury_n": 11,
+    "injury_pct": 28.21
+   },
+   {
+    "category": "IMPOUNDING DAM",
+    "n": 20,
+    "no_injury_n": 20,
+    "no_injury_pct": 100.0,
+    "ci95": [
+     83.89,
+     100.0
+    ],
+    "injury_n": 0,
+    "injury_pct": 0.0
+   }
+  ],
+  "annual_no_injury": [
+   {
+    "year": 2013,
+    "no_injury_n": 623,
+    "n": 949,
+    "pct": 65.65,
+    "ci95": [
+     62.57,
+     68.6
+    ]
+   },
+   {
+    "year": 2014,
+    "no_injury_n": 732,
+    "n": 1025,
+    "pct": 71.41,
+    "ci95": [
+     68.57,
+     74.1
+    ]
+   },
+   {
+    "year": 2015,
+    "no_injury_n": 596,
+    "n": 826,
+    "pct": 72.15,
+    "ci95": [
+     69.0,
+     75.1
+    ]
+   },
+   {
+    "year": 2016,
+    "no_injury_n": 465,
+    "n": 664,
+    "pct": 70.03,
+    "ci95": [
+     66.44,
+     73.39
+    ]
+   },
+   {
+    "year": 2017,
+    "no_injury_n": 451,
+    "n": 644,
+    "pct": 70.03,
+    "ci95": [
+     66.38,
+     73.44
+    ]
+   },
+   {
+    "year": 2018,
+    "no_injury_n": 464,
+    "n": 634,
+    "pct": 73.19,
+    "ci95": [
+     69.61,
+     76.49
+    ]
+   },
+   {
+    "year": 2019,
+    "no_injury_n": 474,
+    "n": 661,
+    "pct": 71.71,
+    "ci95": [
+     68.16,
+     75.01
+    ]
+   },
+   {
+    "year": 2020,
+    "no_injury_n": 393,
+    "n": 556,
+    "pct": 70.68,
+    "ci95": [
+     66.77,
+     74.31
+    ]
+   },
+   {
+    "year": 2021,
+    "no_injury_n": 400,
+    "n": 577,
+    "pct": 69.32,
+    "ci95": [
+     65.44,
+     72.95
+    ]
+   },
+   {
+    "year": 2022,
+    "no_injury_n": 440,
+    "n": 632,
+    "pct": 69.62,
+    "ci95": [
+     65.93,
+     73.08
+    ]
+   },
+   {
+    "year": 2023,
+    "no_injury_n": 414,
+    "n": 615,
+    "pct": 67.32,
+    "ci95": [
+     63.51,
+     70.91
+    ]
+   },
+   {
+    "year": 2024,
+    "no_injury_n": 425,
+    "n": 594,
+    "pct": 71.55,
+    "ci95": [
+     67.79,
+     75.03
+    ]
+   }
+  ],
+  "ratio_2013": 0.11,
+  "ratio_2024": 0.11,
+  "ratio_2000": 0.165,
+  "ratio_trend_main_ols": {
+   "slope": 0.000819,
+   "annual_change_pct": 0.082,
+   "ci95_pct": [
+    -0.982,
+    1.157
+   ],
+   "p": 0.8677331018692266,
+   "r2": 0.0029,
+   "n_years": 12
+  },
+  "ratio_trend_full_ols": {
+   "slope": -0.02648,
+   "annual_change_pct": -2.613,
+   "ci95_pct": [
+    -3.376,
+    -1.844
+   ],
+   "p": 4.2405210769252583e-07,
+   "r2": 0.6784,
+   "n_years": 25
+  },
+  "ratio_series": [
+   {
+    "year": 2000,
+    "marked_n": 2788,
+    "all_injury_records": 16901,
+    "ratio": 0.165
+   },
+   {
+    "year": 2001,
+    "marked_n": 2773,
+    "all_injury_records": 15679,
+    "ratio": 0.177
+   },
+   {
+    "year": 2002,
+    "marked_n": 2492,
+    "all_injury_records": 14326,
+    "ratio": 0.174
+   },
+   {
+    "year": 2003,
+    "marked_n": 2076,
+    "all_injury_records": 12125,
+    "ratio": 0.171
+   },
+   {
+    "year": 2004,
+    "marked_n": 2195,
+    "all_injury_records": 12490,
+    "ratio": 0.176
+   },
+   {
+    "year": 2005,
+    "marked_n": 1990,
+    "all_injury_records": 12931,
+    "ratio": 0.154
+   },
+   {
+    "year": 2006,
+    "marked_n": 2120,
+    "all_injury_records": 12478,
+    "ratio": 0.17
+   },
+   {
+    "year": 2007,
+    "marked_n": 2313,
+    "all_injury_records": 12091,
+    "ratio": 0.191
+   },
+   {
+    "year": 2008,
+    "marked_n": 2081,
+    "all_injury_records": 11568,
+    "ratio": 0.18
+   },
+   {
+    "year": 2009,
+    "marked_n": 1625,
+    "all_injury_records": 9280,
+    "ratio": 0.175
+   },
+   {
+    "year": 2010,
+    "marked_n": 1764,
+    "all_injury_records": 8993,
+    "ratio": 0.196
+   },
+   {
+    "year": 2011,
+    "marked_n": 1675,
+    "all_injury_records": 9414,
+    "ratio": 0.178
+   },
+   {
+    "year": 2012,
+    "marked_n": 1134,
+    "all_injury_records": 8938,
+    "ratio": 0.127
+   },
+   {
+    "year": 2013,
+    "marked_n": 949,
+    "all_injury_records": 8660,
+    "ratio": 0.11
+   },
+   {
+    "year": 2014,
+    "marked_n": 1025,
+    "all_injury_records": 8350,
+    "ratio": 0.123
+   },
+   {
+    "year": 2015,
+    "marked_n": 826,
+    "all_injury_records": 7334,
+    "ratio": 0.113
+   },
+   {
+    "year": 2016,
+    "marked_n": 664,
+    "all_injury_records": 6335,
+    "ratio": 0.105
+   },
+   {
+    "year": 2017,
+    "marked_n": 644,
+    "all_injury_records": 6287,
+    "ratio": 0.102
+   },
+   {
+    "year": 2018,
+    "marked_n": 634,
+    "all_injury_records": 6179,
+    "ratio": 0.103
+   },
+   {
+    "year": 2019,
+    "marked_n": 661,
+    "all_injury_records": 6145,
+    "ratio": 0.108
+   },
+   {
+    "year": 2020,
+    "marked_n": 556,
+    "all_injury_records": 4834,
+    "ratio": 0.115
+   },
+   {
+    "year": 2021,
+    "marked_n": 577,
+    "all_injury_records": 5114,
+    "ratio": 0.113
+   },
+   {
+    "year": 2022,
+    "marked_n": 632,
+    "all_injury_records": 5354,
+    "ratio": 0.118
+   },
+   {
+    "year": 2023,
+    "marked_n": 615,
+    "all_injury_records": 5501,
+    "ratio": 0.112
+   },
+   {
+    "year": 2024,
+    "marked_n": 594,
+    "all_injury_records": 5414,
+    "ratio": 0.11
+   }
+  ]
+ },
+ "coal_metal": {
+  "full_2000_2024": {
+   "coal": {
+    "n": 25464,
+    "hours": 3840255554,
+    "rate_2000": 2.542,
+    "rate_first": 2.542,
+    "rate_last": 0.637,
+    "rate_change_pct": -74.9,
+    "poisson_count": {
+     "annual_change_pct": -8.392,
+     "ci95_pct": [
+      -8.566,
+      -8.217
+     ],
+     "p": 0.0,
+     "n_years": 25,
+     "deviance": 1086.744,
+     "df_resid": 23
+    },
+    "poisson_rate": {
+     "annual_change_pct": -7.013,
+     "ci95_pct": [
+      -7.204,
+      -6.821
+     ],
+     "p": 0.0,
+     "n_years": 25,
+     "deviance": 472.16,
+     "df_resid": 23
+    }
+   },
+   "metal_nonmetal": {
+    "n": 9939,
+    "hours": 8404835527,
+    "rate_2000": 0.418,
+    "rate_first": 0.418,
+    "rate_last": 0.155,
+    "rate_change_pct": -63.0,
+    "poisson_count": {
+     "annual_change_pct": -4.72,
+     "ci95_pct": [
+      -4.989,
+      -4.45
+     ],
+     "p": 1.5427272299580544e-246,
+     "n_years": 25,
+     "deviance": 228.653,
+     "df_resid": 23
+    },
+    "poisson_rate": {
+     "annual_change_pct": -4.318,
+     "ci95_pct": [
+      -4.584,
+      -4.052
+     ],
+     "p": 1.6439750716642557e-212,
+     "n_years": 25,
+     "deviance": 180.291,
+     "df_resid": 23
+    }
+   }
+  },
+  "main_2013_2024": {
+   "coal": {
+    "n": 5001,
+    "hours": 1461590616,
+    "rate_2000": null,
+    "rate_first": 0.688,
+    "rate_last": 0.637,
+    "rate_change_pct": -7.4,
+    "poisson_count": {
+     "annual_change_pct": -7.074,
+     "ci95_pct": [
+      -7.832,
+      -6.31
+     ],
+     "p": 4.311902498760011e-69,
+     "n_years": 12,
+     "deviance": 91.841,
+     "df_resid": 10
+    },
+    "poisson_rate": {
+     "annual_change_pct": -1.327,
+     "ci95_pct": [
+      -2.103,
+      -0.544
+     ],
+     "p": 0.0009225255235142489,
+     "n_years": 12,
+     "deviance": 18.75,
+     "df_resid": 10
+    }
+   },
+   "metal_nonmetal": {
+    "n": 3376,
+    "hours": 3989456019,
+    "rate_2000": null,
+    "rate_first": 0.2,
+    "rate_last": 0.155,
+    "rate_change_pct": -22.7,
+    "poisson_count": {
+     "annual_change_pct": -1.226,
+     "ci95_pct": [
+      -2.187,
+      -0.255
+     ],
+     "p": 0.013419906037675615,
+     "n_years": 12,
+     "deviance": 33.085,
+     "df_resid": 10
+    },
+    "poisson_rate": {
+     "annual_change_pct": -1.82,
+     "ci95_pct": [
+      -2.772,
+      -0.859
+     ],
+     "p": 0.00021924472840857679,
+     "n_years": 12,
+     "deviance": 33.349,
+     "df_resid": 10
+    }
+   }
+  },
+  "category_x_minetype_main": {
+   "chi2": 1961.672,
+   "df": 11,
+   "p": 0.0,
+   "cramer_v": 0.4839,
+   "n": 8377,
+   "min_expected": 8.06
+  },
+  "top5_by_minetype": {
+   "COAL": [
+    {
+     "category": "ROOF FALL",
+     "n": 2460,
+     "share_pct": 49.19
+    },
+    {
+     "category": "HOISTING",
+     "n": 892,
+     "share_pct": 17.84
+    },
+    {
+     "category": "SERIOUS INJURY",
+     "n": 666,
+     "share_pct": 13.32
+    },
+    {
+     "category": "MINE FIRE",
+     "n": 419,
+     "share_pct": 8.38
+    },
+    {
+     "category": "ENTRAPMENT",
+     "n": 157,
+     "share_pct": 3.14
+    }
+   ],
+   "METAL_NONMETAL": [
+    {
+     "category": "SERIOUS INJURY",
+     "n": 1150,
+     "share_pct": 34.06
+    },
+    {
+     "category": "HOISTING",
+     "n": 786,
+     "share_pct": 23.28
+    },
+    {
+     "category": "MINE FIRE",
+     "n": 420,
+     "share_pct": 12.44
+    },
+    {
+     "category": "ENTRAPMENT",
+     "n": 297,
+     "share_pct": 8.8
+    },
+    {
+     "category": "DEATH",
+     "n": 245,
+     "share_pct": 7.26
+    }
+   ]
+  },
+  "coal_share_marked_vs_unmarked_full": {
+   "marked_coal_pct": 71.93,
+   "unmarked_coal_pct": 43.29,
+   "marked_coal_n": 25464,
+   "unmarked_coal_n": 99591
+  },
+  "coal_share_marked_vs_unmarked_main": {
+   "marked_coal_pct": 59.7,
+   "unmarked_coal_pct": 39.34,
+   "marked_coal_n": 5001,
+   "unmarked_coal_n": 29797
+  },
+  "category_coal_share_main": {
+   "ROOF FALL": {
+    "coal_n": 2460,
+    "coal_pct": 92.9
+   },
+   "SERIOUS INJURY": {
+    "coal_n": 666,
+    "coal_pct": 36.67
+   },
+   "HOISTING": {
+    "coal_n": 892,
+    "coal_pct": 53.16
+   },
+   "MINE FIRE": {
+    "coal_n": 419,
+    "coal_pct": 49.94
+   },
+   "DEATH": {
+    "coal_n": 140,
+    "coal_pct": 36.36
+   },
+   "GAS OF DUST IGNITION": {
+    "coal_n": 120,
+    "coal_pct": 54.05
+   },
+   "ENTRAPMENT": {
+    "coal_n": 157,
+    "coal_pct": 34.58
+   },
+   "INNUMDATION": {
+    "coal_n": 85,
+    "coal_pct": 62.04
+   },
+   "OFFSITE INJURY": {
+    "coal_n": 32,
+    "coal_pct": 32.65
+   },
+   "OUTBURST": {
+    "coal_n": 19,
+    "coal_pct": 46.34
+   },
+   "EXPLOSIVES": {
+    "coal_n": 5,
+    "coal_pct": 12.82
+   },
+   "IMPOUNDING DAM": {
+    "coal_n": 6,
+    "coal_pct": 30.0
+   }
+  }
+ },
+ "breakpoint_diagnostics": {
+  "full_totals": {
+   "count_2000": 2788,
+   "count_2024": 594,
+   "change_pct": -78.7,
+   "rate_2000": 1.043,
+   "rate_2024": 0.262,
+   "ols_count": {
+    "slope": -0.077656,
+    "annual_change_pct": -7.472,
+    "ci95_pct": [
+     -8.353,
+     -6.582
+    ],
+    "p": 2.1124568263144154e-14,
+    "r2": 0.9246,
+    "n_years": 25
+   },
+   "poisson_count": {
+    "annual_change_pct": -7.316,
+    "ci95_pct": [
+     -7.462,
+     -7.17
+    ],
+    "p": 0.0,
+    "n_years": 25,
+    "deviance": 787.672,
+    "df_resid": 23
+   },
+   "poisson_rate": {
+    "annual_change_pct": -6.534,
+    "ci95_pct": [
+     -6.683,
+     -6.385
+    ],
+    "p": 0.0,
+    "n_years": 25,
+    "deviance": 533.184,
+    "df_resid": 23
+   },
+   "excl_2020_ols_count": {
+    "slope": -0.076634,
+    "annual_change_pct": -7.377,
+    "ci95_pct": [
+     -8.287,
+     -6.458
+    ],
+    "p": 1.1700114407728997e-13,
+    "r2": 0.9218,
+    "n_years": 24
+   },
+   "excl_2020_poisson_rate": {
+    "annual_change_pct": -6.502,
+    "ci95_pct": [
+     -6.655,
+     -6.349
+    ],
+    "p": 0.0,
+    "n_years": 24,
+    "deviance": 530.001,
+    "df_resid": 22
+   },
+   "all_injury_records_2000": 16901,
+   "all_injury_records_2024": 5414,
+   "all_injury_records_ols": {
+    "slope": -0.051099,
+    "annual_change_pct": -4.982,
+    "ci95_pct": [
+     -5.414,
+     -4.547
+    ],
+    "p": 1.8867129046592177e-17,
+    "r2": 0.959,
+    "n_years": 25
+   }
+  },
+  "break_2002_2003": {
+   "years": [
+    2002,
+    2003
+   ],
+   "total_marked": {
+    "before": 2492,
+    "after": 2076,
+    "delta": -416
+   },
+   "all_accidents": {
+    "before": 16009,
+    "after": 14481,
+    "delta": -1528
+   },
+   "marked_share_pct": {
+    "before": 15.57,
+    "after": 14.34
+   },
+   "by_category": {
+    "ROOF FALL": {
+     "before": 1202,
+     "after": 1179,
+     "delta": -23,
+     "coal": {
+      "before": 1175,
+      "after": 1162
+     },
+     "metal": {
+      "before": 27,
+      "after": 17
+     }
+    },
+    "SERIOUS INJURY": {
+     "before": 853,
+     "after": 480,
+     "delta": -373,
+     "coal": {
+      "before": 321,
+      "after": 169
+     },
+     "metal": {
+      "before": 532,
+      "after": 311
+     }
+    },
+    "HOISTING": {
+     "before": 180,
+     "after": 187,
+     "delta": 7,
+     "coal": {
+      "before": 120,
+      "after": 114
+     },
+     "metal": {
+      "before": 60,
+      "after": 73
+     }
+    },
+    "MINE FIRE": {
+     "before": 42,
+     "after": 40,
+     "delta": -2,
+     "coal": {
+      "before": 21,
+      "after": 18
+     },
+     "metal": {
+      "before": 21,
+      "after": 22
+     }
+    },
+    "DEATH": {
+     "before": 68,
+     "after": 56,
+     "delta": -12,
+     "coal": {
+      "before": 27,
+      "after": 30
+     },
+     "metal": {
+      "before": 41,
+      "after": 26
+     }
+    },
+    "GAS OF DUST IGNITION": {
+     "before": 80,
+     "after": 70,
+     "delta": -10,
+     "coal": {
+      "before": 72,
+      "after": 62
+     },
+     "metal": {
+      "before": 8,
+      "after": 8
+     }
+    },
+    "ENTRAPMENT": {
+     "before": 14,
+     "after": 16,
+     "delta": 2,
+     "coal": {
+      "before": 10,
+      "after": 7
+     },
+     "metal": {
+      "before": 4,
+      "after": 9
+     }
+    },
+    "INNUMDATION": {
+     "before": 18,
+     "after": 22,
+     "delta": 4,
+     "coal": {
+      "before": 12,
+      "after": 19
+     },
+     "metal": {
+      "before": 6,
+      "after": 3
+     }
+    },
+    "OFFSITE INJURY": {
+     "before": 16,
+     "after": 12,
+     "delta": -4,
+     "coal": {
+      "before": 4,
+      "after": 4
+     },
+     "metal": {
+      "before": 12,
+      "after": 8
+     }
+    },
+    "OUTBURST": {
+     "before": 8,
+     "after": 10,
+     "delta": 2,
+     "coal": {
+      "before": 5,
+      "after": 8
+     },
+     "metal": {
+      "before": 3,
+      "after": 2
+     }
+    },
+    "EXPLOSIVES": {
+     "before": 8,
+     "after": 3,
+     "delta": -5,
+     "coal": {
+      "before": 2,
+      "after": 2
+     },
+     "metal": {
+      "before": 6,
+      "after": 1
+     }
+    },
+    "IMPOUNDING DAM": {
+     "before": 3,
+     "after": 1,
+     "delta": -2,
+     "coal": {
+      "before": 1,
+      "after": 0
+     },
+     "metal": {
+      "before": 2,
+      "after": 1
+     }
+    }
+   },
+   "by_minetype": {
+    "coal_marked": {
+     "before": 1770,
+     "after": 1595
+    },
+    "metal_marked": {
+     "before": 722,
+     "after": 481
+    },
+    "all_coal_accidents": {
+     "before": 8029,
+     "after": 7046
+    }
+   },
+   "not_marked_vs_nvf": {
+    "not_marked": {
+     "before": 13484,
+     "after": 10051
+    },
+    "no_value_found": {
+     "before": 33,
+     "after": 2354
+    }
+   }
+  },
+  "break_2011_2012": {
+   "years": [
+    2011,
+    2012
+   ],
+   "total_marked": {
+    "before": 1675,
+    "after": 1134,
+    "delta": -541
+   },
+   "all_accidents": {
+    "before": 11038,
+    "after": 10036,
+    "delta": -1002
+   },
+   "marked_share_pct": {
+    "before": 15.17,
+    "after": 11.3
+   },
+   "by_category": {
+    "ROOF FALL": {
+     "before": 804,
+     "after": 456,
+     "delta": -348,
+     "coal": {
+      "before": 784,
+      "after": 439
+     },
+     "metal": {
+      "before": 20,
+      "after": 17
+     }
+    },
+    "SERIOUS INJURY": {
+     "before": 389,
+     "after": 310,
+     "delta": -79,
+     "coal": {
+      "before": 225,
+      "after": 163
+     },
+     "metal": {
+      "before": 164,
+      "after": 147
+     }
+    },
+    "HOISTING": {
+     "before": 240,
+     "after": 165,
+     "delta": -75,
+     "coal": {
+      "before": 151,
+      "after": 97
+     },
+     "metal": {
+      "before": 89,
+      "after": 68
+     }
+    },
+    "MINE FIRE": {
+     "before": 74,
+     "after": 51,
+     "delta": -23,
+     "coal": {
+      "before": 35,
+      "after": 26
+     },
+     "metal": {
+      "before": 39,
+      "after": 25
+     }
+    },
+    "DEATH": {
+     "before": 36,
+     "after": 36,
+     "delta": 0,
+     "coal": {
+      "before": 19,
+      "after": 20
+     },
+     "metal": {
+      "before": 17,
+      "after": 16
+     }
+    },
+    "GAS OF DUST IGNITION": {
+     "before": 44,
+     "after": 38,
+     "delta": -6,
+     "coal": {
+      "before": 20,
+      "after": 21
+     },
+     "metal": {
+      "before": 24,
+      "after": 17
+     }
+    },
+    "ENTRAPMENT": {
+     "before": 36,
+     "after": 34,
+     "delta": -2,
+     "coal": {
+      "before": 16,
+      "after": 20
+     },
+     "metal": {
+      "before": 20,
+      "after": 14
+     }
+    },
+    "INNUMDATION": {
+     "before": 18,
+     "after": 15,
+     "delta": -3,
+     "coal": {
+      "before": 13,
+      "after": 11
+     },
+     "metal": {
+      "before": 5,
+      "after": 4
+     }
+    },
+    "OFFSITE INJURY": {
+     "before": 12,
+     "after": 14,
+     "delta": 2,
+     "coal": {
+      "before": 5,
+      "after": 8
+     },
+     "metal": {
+      "before": 7,
+      "after": 6
+     }
+    },
+    "OUTBURST": {
+     "before": 15,
+     "after": 8,
+     "delta": -7,
+     "coal": {
+      "before": 8,
+      "after": 5
+     },
+     "metal": {
+      "before": 7,
+      "after": 3
+     }
+    },
+    "EXPLOSIVES": {
+     "before": 4,
+     "after": 2,
+     "delta": -2,
+     "coal": {
+      "before": 0,
+      "after": 1
+     },
+     "metal": {
+      "before": 4,
+      "after": 1
+     }
+    },
+    "IMPOUNDING DAM": {
+     "before": 3,
+     "after": 5,
+     "delta": 2,
+     "coal": {
+      "before": 0,
+      "after": 0
+     },
+     "metal": {
+      "before": 3,
+      "after": 5
+     }
+    }
+   },
+   "by_minetype": {
+    "coal_marked": {
+     "before": 1276,
+     "after": 811
+    },
+    "metal_marked": {
+     "before": 399,
+     "after": 323
+    },
+    "all_coal_accidents": {
+     "before": 6089,
+     "after": 5105
+    }
+   },
+   "not_marked_vs_nvf": {
+    "not_marked": {
+     "before": 40,
+     "after": 31
+    },
+    "no_value_found": {
+     "before": 9323,
+     "after": 8871
+    }
+   }
+  },
+  "direction_mismatch_main_vs_full": [
+   {
+    "category": "ENTRAPMENT",
+    "full_2000_2024_annual_change_pct": 2.54,
+    "full_p": 4.971831508581521e-07,
+    "main_2013_2024_annual_change_pct": -5.773,
+    "main_p": 1.5703152713439213e-05
+   }
+  ],
+  "year_profile_full": [
+   {
+    "year": 2000,
+    "all_accidents": 18704,
+    "marked_n": 2788,
+    "marked_share_pct": 14.91,
+    "not_marked_n": 15916,
+    "no_value_found_n": 0,
+    "all_injury_records": 16901,
+    "marked_to_injury_ratio": 0.165
+   },
+   {
+    "year": 2001,
+    "all_accidents": 17558,
+    "marked_n": 2773,
+    "marked_share_pct": 15.79,
+    "not_marked_n": 14782,
+    "no_value_found_n": 3,
+    "all_injury_records": 15679,
+    "marked_to_injury_ratio": 0.177
+   },
+   {
+    "year": 2002,
+    "all_accidents": 16009,
+    "marked_n": 2492,
+    "marked_share_pct": 15.57,
+    "not_marked_n": 13484,
+    "no_value_found_n": 33,
+    "all_injury_records": 14326,
+    "marked_to_injury_ratio": 0.174
+   },
+   {
+    "year": 2003,
+    "all_accidents": 14481,
+    "marked_n": 2076,
+    "marked_share_pct": 14.34,
+    "not_marked_n": 10051,
+    "no_value_found_n": 2354,
+    "all_injury_records": 12125,
+    "marked_to_injury_ratio": 0.171
+   },
+   {
+    "year": 2004,
+    "all_accidents": 14505,
+    "marked_n": 2195,
+    "marked_share_pct": 15.13,
+    "not_marked_n": 1361,
+    "no_value_found_n": 10949,
+    "all_injury_records": 12490,
+    "marked_to_injury_ratio": 0.176
+   },
+   {
+    "year": 2005,
+    "all_accidents": 14787,
+    "marked_n": 1990,
+    "marked_share_pct": 13.46,
+    "not_marked_n": 23,
+    "no_value_found_n": 12774,
+    "all_injury_records": 12931,
+    "marked_to_injury_ratio": 0.154
+   },
+   {
+    "year": 2006,
+    "all_accidents": 14498,
+    "marked_n": 2120,
+    "marked_share_pct": 14.62,
+    "not_marked_n": 24,
+    "no_value_found_n": 12354,
+    "all_injury_records": 12478,
+    "marked_to_injury_ratio": 0.17
+   },
+   {
+    "year": 2007,
+    "all_accidents": 14383,
+    "marked_n": 2313,
+    "marked_share_pct": 16.08,
+    "not_marked_n": 39,
+    "no_value_found_n": 12031,
+    "all_injury_records": 12091,
+    "marked_to_injury_ratio": 0.191
+   },
+   {
+    "year": 2008,
+    "all_accidents": 13609,
+    "marked_n": 2081,
+    "marked_share_pct": 15.29,
+    "not_marked_n": 42,
+    "no_value_found_n": 11486,
+    "all_injury_records": 11568,
+    "marked_to_injury_ratio": 0.18
+   },
+   {
+    "year": 2009,
+    "all_accidents": 10968,
+    "marked_n": 1625,
+    "marked_share_pct": 14.82,
+    "not_marked_n": 32,
+    "no_value_found_n": 9311,
+    "all_injury_records": 9280,
+    "marked_to_injury_ratio": 0.175
+   },
+   {
+    "year": 2010,
+    "all_accidents": 10756,
+    "marked_n": 1764,
+    "marked_share_pct": 16.4,
+    "not_marked_n": 26,
+    "no_value_found_n": 8966,
+    "all_injury_records": 8993,
+    "marked_to_injury_ratio": 0.196
+   },
+   {
+    "year": 2011,
+    "all_accidents": 11038,
+    "marked_n": 1675,
+    "marked_share_pct": 15.17,
+    "not_marked_n": 40,
+    "no_value_found_n": 9323,
+    "all_injury_records": 9414,
+    "marked_to_injury_ratio": 0.178
+   },
+   {
+    "year": 2012,
+    "all_accidents": 10036,
+    "marked_n": 1134,
+    "marked_share_pct": 11.3,
+    "not_marked_n": 31,
+    "no_value_found_n": 8871,
+    "all_injury_records": 8938,
+    "marked_to_injury_ratio": 0.127
+   },
+   {
+    "year": 2013,
+    "all_accidents": 9581,
+    "marked_n": 949,
+    "marked_share_pct": 9.91,
+    "not_marked_n": 0,
+    "no_value_found_n": 8632,
+    "all_injury_records": 8660,
+    "marked_to_injury_ratio": 0.11
+   },
+   {
+    "year": 2014,
+    "all_accidents": 9420,
+    "marked_n": 1025,
+    "marked_share_pct": 10.88,
+    "not_marked_n": 0,
+    "no_value_found_n": 8395,
+    "all_injury_records": 8350,
+    "marked_to_injury_ratio": 0.123
+   },
+   {
+    "year": 2015,
+    "all_accidents": 8239,
+    "marked_n": 826,
+    "marked_share_pct": 10.03,
+    "not_marked_n": 0,
+    "no_value_found_n": 7413,
+    "all_injury_records": 7334,
+    "marked_to_injury_ratio": 0.113
+   },
+   {
+    "year": 2016,
+    "all_accidents": 7067,
+    "marked_n": 664,
+    "marked_share_pct": 9.4,
+    "not_marked_n": 0,
+    "no_value_found_n": 6403,
+    "all_injury_records": 6335,
+    "marked_to_injury_ratio": 0.105
+   },
+   {
+    "year": 2017,
+    "all_accidents": 6984,
+    "marked_n": 644,
+    "marked_share_pct": 9.22,
+    "not_marked_n": 0,
+    "no_value_found_n": 6340,
+    "all_injury_records": 6287,
+    "marked_to_injury_ratio": 0.102
+   },
+   {
+    "year": 2018,
+    "all_accidents": 6863,
+    "marked_n": 634,
+    "marked_share_pct": 9.24,
+    "not_marked_n": 0,
+    "no_value_found_n": 6229,
+    "all_injury_records": 6179,
+    "marked_to_injury_ratio": 0.103
+   },
+   {
+    "year": 2019,
+    "all_accidents": 6824,
+    "marked_n": 661,
+    "marked_share_pct": 9.69,
+    "not_marked_n": 0,
+    "no_value_found_n": 6163,
+    "all_injury_records": 6145,
+    "marked_to_injury_ratio": 0.108
+   },
+   {
+    "year": 2020,
+    "all_accidents": 5391,
+    "marked_n": 556,
+    "marked_share_pct": 10.31,
+    "not_marked_n": 0,
+    "no_value_found_n": 4835,
+    "all_injury_records": 4834,
+    "marked_to_injury_ratio": 0.115
+   },
+   {
+    "year": 2021,
+    "all_accidents": 5676,
+    "marked_n": 577,
+    "marked_share_pct": 10.17,
+    "not_marked_n": 0,
+    "no_value_found_n": 5099,
+    "all_injury_records": 5114,
+    "marked_to_injury_ratio": 0.113
+   },
+   {
+    "year": 2022,
+    "all_accidents": 5980,
+    "marked_n": 632,
+    "marked_share_pct": 10.57,
+    "not_marked_n": 0,
+    "no_value_found_n": 5348,
+    "all_injury_records": 5354,
+    "marked_to_injury_ratio": 0.118
+   },
+   {
+    "year": 2023,
+    "all_accidents": 6093,
+    "marked_n": 615,
+    "marked_share_pct": 10.09,
+    "not_marked_n": 0,
+    "no_value_found_n": 5478,
+    "all_injury_records": 5501,
+    "marked_to_injury_ratio": 0.112
+   },
+   {
+    "year": 2024,
+    "all_accidents": 5992,
+    "marked_n": 594,
+    "marked_share_pct": 9.91,
+    "not_marked_n": 0,
+    "no_value_found_n": 5398,
+    "all_injury_records": 5414,
+    "marked_to_injury_ratio": 0.11
+   }
+  ]
+ },
+ "mine_fire": {
+  "series_2013_2024": [
+   61,
+   75,
+   49,
+   65,
+   56,
+   67,
+   102,
+   60,
+   73,
+   65,
+   82,
+   84
+  ],
+  "n_main": 839,
+  "coal_n": 419,
+  "metal_n": 420,
+  "no_injury_n": 822,
+  "no_injury_pct": 97.97,
+  "fatal_01": 0,
+  "poisson_count": {
+   "annual_change_pct": 2.613,
+   "ci95_pct": [
+    0.617,
+    4.649
+   ],
+   "p": 0.010076894931014251,
+   "n_years": 12,
+   "deviance": 24.846,
+   "df_resid": 10
+  },
+  "poisson_rate": {
+   "annual_change_pct": 3.659,
+   "ci95_pct": [
+    1.671,
+    5.686
+   ],
+   "p": 0.0002762764769391459,
+   "n_years": 12,
+   "deviance": 20.409,
+   "df_resid": 10
+  },
+  "change_2013_2024_pct": 37.7,
+  "y2013": 61,
+  "y2024": 84
+ },
+ "sensitivity": {
+  "S1_excl_2020": {
+   "n_marked": 7821,
+   "poisson_count": {
+    "annual_change_pct": -4.545,
+    "ci95_pct": [
+     -5.146,
+     -3.941
+    ],
+    "p": 2.6893082430738975e-47,
+    "n_years": 11,
+    "deviance": 91.824,
+    "df_resid": 9
+   },
+   "poisson_rate": {
+    "annual_change_pct": -3.487,
+    "ci95_pct": [
+     -4.087,
+     -2.883
+    ],
+    "p": 7.100760562381081e-29,
+    "n_years": 11,
+    "deviance": 48.491,
+    "df_resid": 9
+   },
+   "ols_count": {
+    "slope": -0.042847,
+    "annual_change_pct": -4.194,
+    "ci95_pct": [
+     -6.296,
+     -2.045
+    ],
+    "p": 0.0018012051142216427,
+    "r2": 0.6795,
+    "n_years": 11
+   }
+  },
+  "S2_2013_2023": {
+   "n_marked": 7783,
+   "poisson_count": {
+    "annual_change_pct": -5.269,
+    "ci95_pct": [
+     -5.938,
+     -4.595
+    ],
+    "p": 1.1998854920267109e-50,
+    "n_years": 11,
+    "deviance": 93.56,
+    "df_resid": 9
+   },
+   "poisson_rate": {
+    "annual_change_pct": -3.808,
+    "ci95_pct": [
+     -4.48,
+     -3.132
+    ],
+    "p": 1.81663423293724e-27,
+    "n_years": 11,
+    "deviance": 48.436,
+    "df_resid": 9
+   },
+   "ols_count": {
+    "slope": -0.050076,
+    "annual_change_pct": -4.884,
+    "ci95_pct": [
+     -7.311,
+     -2.394
+    ],
+    "p": 0.001761545712027114,
+    "r2": 0.681,
+    "n_years": 11
+   }
+  },
+  "S3_2005_2024": {
+   "n_marked": 23079,
+   "poisson_count": {
+    "annual_change_pct": -8.48,
+    "ci95_pct": [
+     -8.7,
+     -8.259
+    ],
+    "p": 0.0,
+    "n_years": 20,
+    "deviance": 566.412,
+    "df_resid": 18
+   },
+   "poisson_rate": {
+    "annual_change_pct": -7.149,
+    "ci95_pct": [
+     -7.372,
+     -6.925
+    ],
+    "p": 0.0,
+    "n_years": 20,
+    "deviance": 463.733,
+    "df_resid": 18
+   },
+   "ols_count": {
+    "slope": -0.083981,
+    "annual_change_pct": -8.055,
+    "ci95_pct": [
+     -9.381,
+     -6.71
+    ],
+    "p": 4.139769195379199e-10,
+    "r2": 0.8913,
+    "n_years": 20
+   }
+  },
+  "S4_coal_only": {
+   "n": 5001,
+   "hours": 1461590616,
+   "rate_2000": null,
+   "rate_first": 0.688,
+   "rate_last": 0.637,
+   "rate_change_pct": -7.4,
+   "poisson_count": {
+    "annual_change_pct": -7.074,
+    "ci95_pct": [
+     -7.832,
+     -6.31
+    ],
+    "p": 4.311902498760011e-69,
+    "n_years": 12,
+    "deviance": 91.841,
+    "df_resid": 10
+   },
+   "poisson_rate": {
+    "annual_change_pct": -1.327,
+    "ci95_pct": [
+     -2.103,
+     -0.544
+    ],
+    "p": 0.0009225255235142489,
+    "n_years": 12,
+    "deviance": 18.75,
+    "df_resid": 10
+   }
+  },
+  "S4_metal_only": {
+   "n": 3376,
+   "hours": 3989456019,
+   "rate_2000": null,
+   "rate_first": 0.2,
+   "rate_last": 0.155,
+   "rate_change_pct": -22.7,
+   "poisson_count": {
+    "annual_change_pct": -1.226,
+    "ci95_pct": [
+     -2.187,
+     -0.255
+    ],
+    "p": 0.013419906037675615,
+    "n_years": 12,
+    "deviance": 33.085,
+    "df_resid": 10
+   },
+   "poisson_rate": {
+    "annual_change_pct": -1.82,
+    "ci95_pct": [
+     -2.772,
+     -0.859
+    ],
+    "p": 0.00021924472840857679,
+    "n_years": 12,
+    "deviance": 33.349,
+    "df_resid": 10
+   }
+  },
+  "S5_broad_severe_01_04": {
+   "broad_severe_n": 1759,
+   "pct": 21.0,
+   "n": 8377,
+   "ci95": [
+    20.14,
+    21.88
+   ]
+  },
+  "S6_excl_degree_missing": {
+   "main_missing_n": 0,
+   "main_n_after_exclusion": 8377,
+   "main_no_injury_pct": 70.16,
+   "main_injury_pct": 28.52,
+   "full_missing_n": 5,
+   "full_n_after_exclusion": 35398,
+   "full_no_injury_pct": 69.79,
+   "full_injury_pct": 29.62
+  },
+  "S7_excl_small_categories": {
+   "n_marked": 8277,
+   "poisson_count": {
+    "annual_change_pct": -4.632,
+    "ci95_pct": [
+     -5.23,
+     -4.03
+    ],
+    "p": 2.156447972492168e-49,
+    "n_years": 12,
+    "deviance": 103.458,
+    "df_resid": 10
+   },
+   "poisson_rate": {
+    "annual_change_pct": -3.462,
+    "ci95_pct": [
+     -4.059,
+     -2.861
+    ],
+    "p": 8.808672339858813e-29,
+    "n_years": 12,
+    "deviance": 50.287,
+    "df_resid": 10
+   },
+   "ols_count": {
+    "slope": -0.043563,
+    "annual_change_pct": -4.263,
+    "ci95_pct": [
+     -6.385,
+     -2.092
+    ],
+    "p": 0.001490689892735245,
+    "r2": 0.6521,
+    "n_years": 12
+   },
+   "shares_pct": {
+    "ROOF FALL": 31.99,
+    "SERIOUS INJURY": 21.94,
+    "HOISTING": 20.27,
+    "MINE FIRE": 10.14,
+    "DEATH": 4.65,
+    "GAS OF DUST IGNITION": 2.68,
+    "ENTRAPMENT": 5.49,
+    "INNUMDATION": 1.66,
+    "OFFSITE INJURY": 1.18
+   }
+  },
+  "S8_marked_share_trend": {
+   "share_2013": 9.91,
+   "share_2024": 9.91,
+   "ols_loglin": {
+    "slope": 0.001626,
+    "annual_change_pct": 0.163,
+    "ci95_pct": [
+     -0.829,
+     1.164
+    ],
+    "p": 0.7232598516945478,
+    "r2": 0.0131,
+    "n_years": 12
+   },
+   "min": 9.22,
+   "max": 10.88
+  }
+ },
+ "year_series_main": [
+  {
+   "year": 2013,
+   "marked_n": 949,
+   "no_injury_00": 623,
+   "no_injury_share_pct": 65.65,
+   "no_injury_ci95": [
+    62.57,
+    68.6
+   ],
+   "injury_record": 321,
+   "severe_01_02": 48,
+   "fatal_01": 41,
+   "all_hours": 504338011,
+   "marked_rate_per_200k": 0.376,
+   "injury_rate_per_200k": 0.127,
+   "all_accidents": 9581,
+   "marked_share_pct": 9.91
+  },
+  {
+   "year": 2014,
+   "marked_n": 1025,
+   "no_injury_00": 732,
+   "no_injury_share_pct": 71.41,
+   "no_injury_ci95": [
+    68.57,
+    74.1
+   ],
+   "injury_record": 281,
+   "severe_01_02": 51,
+   "fatal_01": 42,
+   "all_hours": 499992777,
+   "marked_rate_per_200k": 0.41,
+   "injury_rate_per_200k": 0.112,
+   "all_accidents": 9420,
+   "marked_share_pct": 10.88
+  },
+  {
+   "year": 2015,
+   "marked_n": 826,
+   "no_injury_00": 596,
+   "no_injury_share_pct": 72.15,
+   "no_injury_ci95": [
+    69.0,
+    75.1
+   ],
+   "injury_record": 223,
+   "severe_01_02": 38,
+   "fatal_01": 29,
+   "all_hours": 473623158,
+   "marked_rate_per_200k": 0.349,
+   "injury_rate_per_200k": 0.094,
+   "all_accidents": 8239,
+   "marked_share_pct": 10.03
+  },
+  {
+   "year": 2016,
+   "marked_n": 664,
+   "no_injury_00": 465,
+   "no_injury_share_pct": 70.03,
+   "no_injury_ci95": [
+    66.44,
+    73.39
+   ],
+   "injury_record": 190,
+   "severe_01_02": 31,
+   "fatal_01": 25,
+   "all_hours": 433453633,
+   "marked_rate_per_200k": 0.306,
+   "injury_rate_per_200k": 0.088,
+   "all_accidents": 7067,
+   "marked_share_pct": 9.4
+  },
+  {
+   "year": 2017,
+   "marked_n": 644,
+   "no_injury_00": 451,
+   "no_injury_share_pct": 70.03,
+   "no_injury_ci95": [
+    66.38,
+    73.44
+   ],
+   "injury_record": 182,
+   "severe_01_02": 33,
+   "fatal_01": 28,
+   "all_hours": 447178170,
+   "marked_rate_per_200k": 0.288,
+   "injury_rate_per_200k": 0.081,
+   "all_accidents": 6984,
+   "marked_share_pct": 9.22
+  },
+  {
+   "year": 2018,
+   "marked_n": 634,
+   "no_injury_00": 464,
+   "no_injury_share_pct": 73.19,
+   "no_injury_ci95": [
+    69.61,
+    76.49
+   ],
+   "injury_record": 161,
+   "severe_01_02": 35,
+   "fatal_01": 28,
+   "all_hours": 462146039,
+   "marked_rate_per_200k": 0.274,
+   "injury_rate_per_200k": 0.07,
+   "all_accidents": 6863,
+   "marked_share_pct": 9.24
+  },
+  {
+   "year": 2019,
+   "marked_n": 661,
+   "no_injury_00": 474,
+   "no_injury_share_pct": 71.71,
+   "no_injury_ci95": [
+    68.16,
+    75.01
+   ],
+   "injury_record": 178,
+   "severe_01_02": 40,
+   "fatal_01": 27,
+   "all_hours": 462826571,
+   "marked_rate_per_200k": 0.286,
+   "injury_rate_per_200k": 0.077,
+   "all_accidents": 6824,
+   "marked_share_pct": 9.69
+  },
+  {
+   "year": 2020,
+   "marked_n": 556,
+   "no_injury_00": 393,
+   "no_injury_share_pct": 70.68,
+   "no_injury_ci95": [
+    66.77,
+    74.31
+   ],
+   "injury_record": 154,
+   "severe_01_02": 40,
+   "fatal_01": 29,
+   "all_hours": 410797283,
+   "marked_rate_per_200k": 0.271,
+   "injury_rate_per_200k": 0.075,
+   "all_accidents": 5391,
+   "marked_share_pct": 10.31
+  },
+  {
+   "year": 2021,
+   "marked_n": 577,
+   "no_injury_00": 400,
+   "no_injury_share_pct": 69.32,
+   "no_injury_ci95": [
+    65.44,
+    72.95
+   ],
+   "injury_record": 168,
+   "severe_01_02": 45,
+   "fatal_01": 38,
+   "all_hours": 413802746,
+   "marked_rate_per_200k": 0.279,
+   "injury_rate_per_200k": 0.081,
+   "all_accidents": 5676,
+   "marked_share_pct": 10.17
+  },
+  {
+   "year": 2022,
+   "marked_n": 632,
+   "no_injury_00": 440,
+   "no_injury_share_pct": 69.62,
+   "no_injury_ci95": [
+    65.93,
+    73.08
+   ],
+   "injury_record": 179,
+   "severe_01_02": 33,
+   "fatal_01": 30,
+   "all_hours": 437409480,
+   "marked_rate_per_200k": 0.289,
+   "injury_rate_per_200k": 0.082,
+   "all_accidents": 5980,
+   "marked_share_pct": 10.57
+  },
+  {
+   "year": 2023,
+   "marked_n": 615,
+   "no_injury_00": 414,
+   "no_injury_share_pct": 67.32,
+   "no_injury_ci95": [
+    63.51,
+    70.91
+   ],
+   "injury_record": 188,
+   "severe_01_02": 44,
+   "fatal_01": 40,
+   "all_hours": 452323109,
+   "marked_rate_per_200k": 0.272,
+   "injury_rate_per_200k": 0.083,
+   "all_accidents": 6093,
+   "marked_share_pct": 10.09
+  },
+  {
+   "year": 2024,
+   "marked_n": 594,
+   "no_injury_00": 425,
+   "no_injury_share_pct": 71.55,
+   "no_injury_ci95": [
+    67.79,
+    75.03
+   ],
+   "injury_record": 164,
+   "severe_01_02": 35,
+   "fatal_01": 28,
+   "all_hours": 453155658,
+   "marked_rate_per_200k": 0.262,
+   "injury_rate_per_200k": 0.072,
+   "all_accidents": 5992,
+   "marked_share_pct": 9.91
+  }
+ ]
+}
