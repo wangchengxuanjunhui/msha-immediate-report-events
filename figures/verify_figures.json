@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "file": "Figure1.png",
+      "size": [
+        4134,
+        2765
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "file": "Figure1.tif",
+      "size": [
+        4134,
+        2765
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw"
+    },
+    {
+      "file": "Figure2.png",
+      "size": [
+        4113,
+        2443
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "file": "Figure2.tif",
+      "size": [
+        4113,
+        2443
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw"
+    },
+    {
+      "file": "Figure3.png",
+      "size": [
+        3962,
+        1635
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "file": "Figure3.tif",
+      "size": [
+        3962,
+        1635
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw"
+    }
+  ],
+  "n_figures": 3,
+  "assertions_passed": true,
+  "captions_verbatim_from_manuscript": true
+}
